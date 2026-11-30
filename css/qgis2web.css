@@ -198,6 +198,9 @@
             white-space: nowrap;
         }
         
+        .leaflet-control-layers-expanded .leaflet-control-layers-toggle {
+            display: none;
+        }
         .css__1 {
             pointer-events: none!important;
             text-shadow: -2px -2px 0 #fafafa,
@@ -1710,7 +1713,7 @@
                 2px 1px 0 #fafafa,
                 2px 2px 0 #fafafa;
         }
-        .css__58 {
+        .css_RDNA52025_58 {
             pointer-events: none!important;
             text-shadow: -2px -2px 0 #fafafa,
                 -2px -1px 0 #fafafa,
@@ -1765,6 +1768,60 @@
                 2px 2px 0 #fafafa;
         }
         .css_2025_60 {
+            pointer-events: none!important;
+            text-shadow: -2px -2px 0 #fafafa,
+                -2px -1px 0 #fafafa,
+                -2px 0px 0 #fafafa,
+                -2px 1px 0 #fafafa,
+                -2px 2px 0 #fafafa,
+                -1px -2px 0 #fafafa,
+                -1px -1px 0 #fafafa,
+                -1px 0px 0 #fafafa,
+                -1px 1px 0 #fafafa,
+                -1px 2px 0 #fafafa,
+                0px -2px 0 #fafafa,
+                0px -1px 0 #fafafa,
+                0px 1px 0 #fafafa,
+                0px 2px 0 #fafafa,
+                1px -2px 0 #fafafa,
+                1px -1px 0 #fafafa,
+                1px 0px 0 #fafafa,
+                1px 1px 0 #fafafa,
+                1px 2px 0 #fafafa,
+                2px -2px 0 #fafafa,
+                2px -1px 0 #fafafa,
+                2px 0px 0 #fafafa,
+                2px 1px 0 #fafafa,
+                2px 2px 0 #fafafa;
+        }
+        .css_2025_62 {
+            pointer-events: none!important;
+            text-shadow: -2px -2px 0 #fafafa,
+                -2px -1px 0 #fafafa,
+                -2px 0px 0 #fafafa,
+                -2px 1px 0 #fafafa,
+                -2px 2px 0 #fafafa,
+                -1px -2px 0 #fafafa,
+                -1px -1px 0 #fafafa,
+                -1px 0px 0 #fafafa,
+                -1px 1px 0 #fafafa,
+                -1px 2px 0 #fafafa,
+                0px -2px 0 #fafafa,
+                0px -1px 0 #fafafa,
+                0px 1px 0 #fafafa,
+                0px 2px 0 #fafafa,
+                1px -2px 0 #fafafa,
+                1px -1px 0 #fafafa,
+                1px 0px 0 #fafafa,
+                1px 1px 0 #fafafa,
+                1px 2px 0 #fafafa,
+                2px -2px 0 #fafafa,
+                2px -1px 0 #fafafa,
+                2px 0px 0 #fafafa,
+                2px 1px 0 #fafafa,
+                2px 2px 0 #fafafa;
+        }
+        .css_2025_63 {
             pointer-events: none!important;
             text-shadow: -2px -2px 0 #fafafa,
                 -2px -1px 0 #fafafa,
