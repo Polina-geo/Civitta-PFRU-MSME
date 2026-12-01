@@ -34,6 +34,7 @@
 .lg{background:#fff;padding:8px 10px;border-radius:6px;box-shadow:0 1px 5px rgba(0,0,0,.25);max-width:280px;font-size:12px;line-height:1.3}
 .lg-t{font-weight:600;margin-bottom:6px}.lg table td{padding:1px 4px;vertical-align:middle}.lg img{display:block}
 .lg-h{color:#777;margin-top:6px;font-size:11px}
+.bc-icon{background:none;border:none}.bc{display:flex;align-items:flex-end;gap:3px;padding:3px 4px 2px;background:rgba(255,255,255,.88);border-radius:4px;box-shadow:0 1px 3px rgba(0,0,0,.35)}.bc-b{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;width:12px;cursor:pointer}.bc-b span{font-size:8px;line-height:10px;color:#333;font-weight:600}.bc-b i{display:block;width:10px;border-radius:2px 2px 0 0}
 .sw{display:inline-block;width:14px;height:10px;border:1px solid;vertical-align:middle;margin-right:2px}
 @media (max-width:600px){.lg{max-width:180px;font-size:11px}.leaflet-control-layers-expanded{max-width:85vw}}
 </style>
@@ -54,7 +55,7 @@
         <script src="js/Autolinker.min.js"></script>
         <script src="js/rbush.min.js"></script>
         <script src="js/labelgun.min.js"></script>
-        <script src="js/labels.js"></script>
+        <script src="js/labels.js"></script><script>window.resetLabels=function(){};</script>
         <script src="js/leaflet.photon.js"></script>
         <script src="js/leaflet-measure.js"></script>
         <script src="data/_1.js"></script>
@@ -23608,6 +23609,27 @@ simplePopups('layer__64',function(p){var r=[p.REF,p.NAME].filter(has).join(' · 
 simplePopups('layer__65',function(p){return '<div class="pp-o">Залізниця</div>';});
 simplePopups('layer__68',function(p){return '<div class="pp-o">Окуповані території</div><div>Станом на '+(p.date||'')+'</div>';});
 simplePopups('layer__1',function(p){return '<div class="pp-o">'+(p.NAMEUA||'')+'</div>';});
+
+/* bar charts for the Top-3 layers (QGIS diagrams are not exported by qgis2web) */
+if(!map.getPane('charts')){map.createPane('charts');map.getPane('charts').style.zIndex=650;}
+var PAL=['#4e79a7','#f28e2b','#e15759','#76b7b2','#59a14f','#edc948','#b07aa1','#ff9da7','#9c755f','#79706e','#86bcb6','#d37295'];
+Object.keys(LAYERS).forEach(function(k){
+  var c=CFG[k]; if(c.t!=='group') return; var L0=LAYERS[k], cnt={}, ms=[];
+  L0.eachLayer(function(f){var p=f.feature.properties; c.items.forEach(function(it){var v=p[it[0]]; if(has(v)) cnt[v]=(cnt[v]||0)+1;});});
+  var cats=Object.keys(cnt).sort(function(a,b){return (cnt[b]-cnt[a])||a.localeCompare(b,'uk');}), col={};
+  cats.forEach(function(x,i){col[x]=PAL[i%PAL.length];});
+  L0.eachLayer(function(f){
+    var p=f.feature.properties; if(p._ly==null) return;
+    var bars=c.items.filter(function(it){return has(p[it[0]])&&has(p[it[1]]);}); if(!bars.length) return;
+    var H=34, w=bars.length*15+8;
+    var html='<div class="bc">'+bars.map(function(it){var v=Number(p[it[1]]);
+      return '<div class="bc-b" title="'+p[it[0]].replace(/"/g,'&quot;')+'"><span>'+fmt(v,0)+'</span><i style="height:'+Math.max(2,Math.round(v/100*H))+'px;background:'+col[p[it[0]]]+'"></i></div>';}).join('')+'</div>';
+    var m=L.marker([p._ly,p._lx],{pane:'charts',keyboard:false,icon:L.divIcon({className:'bc-icon',html:html,iconSize:[w,H+16],iconAnchor:[w/2,H+16+9]})});
+    m.bindPopup(popup(c,p),{maxWidth:320}); ms.push(m);
+  });
+  ms.forEach(function(m){L0.addLayer(m);});
+  LEG[k]='<table>'+cats.map(function(x){return '<tr><td><span class="sw" style="background:'+col[x]+';border-color:'+col[x]+'"></span></td><td>'+x+'</td></tr>';}).join('')+'</table><div class="lg-h">Висота стовпчика — частка опитаних ММСП, %</div>';
+});
 
 /* legend for the active thematic layer */
 var lg=L.control({position:'bottomright'});
