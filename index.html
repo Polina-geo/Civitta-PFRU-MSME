@@ -37,12 +37,14 @@
 .sw{display:inline-block;width:14px;height:10px;border:1px solid;vertical-align:middle;margin-right:2px}
 @media (max-width:600px){.lg{max-width:180px;font-size:11px}.leaflet-control-layers-expanded{max-width:85vw}}
 </style>
+<style>.leaflet-tooltip{text-align:center}.leaflet-tooltip[class*="css_"]:not(.css__1){display:none!important}</style>
 </head>
     <body>
         <div id="map">
         </div>
         <script src="js/qgis2web_expressions.js"></script>
         <script src="js/leaflet.js"></script>
+        <script>(function(){var g=L.Polygon.prototype.getCenter;L.Polygon.prototype.getCenter=function(){var p=this.feature&&this.feature.properties;if(p&&p._ly!=null&&p._lx!=null)return L.latLng(p._ly,p._lx);return g.apply(this,arguments);};})();</script>
         <script>L.GeoJSON.prototype._setLayerStyle=function(l,s){if(typeof s==="function"){s=s(l.feature)||{stroke:false,fill:false,interactive:false};}if(l.setStyle){l.setStyle(s);}};</script>
         <script src="js/L.Control.Layers.Tree.min.js"></script>
         <script src="js/L.Control.Locate.min.js"></script>
@@ -22772,7 +22774,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__1'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__1'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22785,7 +22787,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__2'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__2'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22798,7 +22800,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_3'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_3'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22811,7 +22813,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_2_4'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_2_4'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22824,7 +22826,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_1_5'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_1_5'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22837,7 +22839,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_6'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_6'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22850,7 +22852,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__7'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__7'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22863,7 +22865,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__8'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__8'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22876,7 +22878,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__9'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__9'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22889,7 +22891,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__10'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__10'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22902,7 +22904,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_11'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_11'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22915,7 +22917,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_2_12'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_2_12'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22928,7 +22930,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_1_13'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_1_13'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22941,7 +22943,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_14'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_14'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22954,7 +22956,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__15'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__15'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22967,7 +22969,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__16'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__16'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22980,7 +22982,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_17'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_17'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -22993,7 +22995,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_2_18'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_2_18'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23006,7 +23008,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_1_19'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_1_19'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23019,7 +23021,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_20'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_20'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23032,7 +23034,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__21'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__21'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23045,7 +23047,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_22'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_22'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23058,7 +23060,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_2_23'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_2_23'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23071,7 +23073,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_1_24'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_1_24'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23084,7 +23086,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_33_25'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_33_25'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23097,7 +23099,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__26'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__26'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23110,7 +23112,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_27'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_27'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23123,7 +23125,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_2_28'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_2_28'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23136,7 +23138,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_1_29'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_1_29'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23149,7 +23151,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_30'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_30'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23162,7 +23164,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__31'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__31'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23175,7 +23177,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_32'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_32'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23188,7 +23190,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_2_33'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_2_33'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23201,7 +23203,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_1_34'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_1_34'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23214,7 +23216,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_35'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_35'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23227,7 +23229,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__36'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__36'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23240,7 +23242,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_20262024_37'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_20262024_37'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23253,7 +23255,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__38'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__38'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23266,7 +23268,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__39'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__39'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23279,7 +23281,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_12_40'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_12_40'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23292,7 +23294,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_12_41'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_12_41'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23305,7 +23307,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_43'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_43'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23318,7 +23320,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_2_44'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_2_44'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23331,7 +23333,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_1_45'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_1_45'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23344,7 +23346,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_312_46'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_312_46'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23357,7 +23359,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_47'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_47'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23370,7 +23372,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_2_48'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_2_48'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23383,7 +23385,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_1_49'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_1_49'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23396,7 +23398,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_50'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_50'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23409,7 +23411,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__51'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__51'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23422,7 +23424,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_52'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_52'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23435,7 +23437,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_2_53'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_2_53'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23448,7 +23450,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_1_54'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_1_54'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23461,7 +23463,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_3_55'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_3_55'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23474,7 +23476,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__56'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css__56'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23487,7 +23489,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_20252024_57'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_20252024_57'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23500,7 +23502,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_RDNA52025_58'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_RDNA52025_58'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23513,7 +23515,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_2025_59'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_2025_59'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23526,7 +23528,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_2025_60'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_2025_60'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23539,7 +23541,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_2025_62'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_2025_62'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23552,7 +23554,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_2025_63'});
+            layer.bindTooltip((layer.feature.properties['NAMEUA'] !== null?String('<div style="color: #323232; font-size: 9pt; font-family: \'Arial\', sans-serif;">' + layer.feature.properties['NAMEUA']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, direction: 'center', offset: [0, 0], className: 'css_2025_63'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -23627,5 +23629,6 @@ map.on('overlayremove',function(){ setTimeout(refreshLegend,0); });
 refreshLegend();
 })();
 </script>
+<script>window.resetLabels=function(){};document.querySelectorAll(".leaflet-tooltip").forEach(function(e){e.style.opacity=1;});</script>
 </body>
 </html>
