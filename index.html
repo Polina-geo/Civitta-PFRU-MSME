@@ -6,13 +6,13 @@
         <meta name="viewport" content="initial-scale=1,user-scalable=no,maximum-scale=1,width=device-width">
         <meta name="mobile-web-app-capable" content="yes">
         <meta name="apple-mobile-web-app-capable" content="yes">
-        <link rel="stylesheet" href="css/leaflet.css?v=20261203a">
-        <link rel="stylesheet" href="css/L.Control.Layers.Tree.css?v=20261203a">
-        <link rel="stylesheet" href="css/L.Control.Locate.min.css?v=20261203a">
-        <link rel="stylesheet" href="css/qgis2web.css?v=20261203a">
-        <link rel="stylesheet" href="css/fontawesome-all.min.css?v=20261203a">
-        <link rel="stylesheet" href="css/leaflet.photon.css?v=20261203a">
-        <link rel="stylesheet" href="css/leaflet-measure.css?v=20261203a">
+        <link rel="stylesheet" href="css/leaflet.css?v=20261207a">
+        <link rel="stylesheet" href="css/L.Control.Layers.Tree.css?v=20261207a">
+        <link rel="stylesheet" href="css/L.Control.Locate.min.css?v=20261207a">
+        <link rel="stylesheet" href="css/qgis2web.css?v=20261207a">
+        <link rel="stylesheet" href="css/fontawesome-all.min.css?v=20261207a">
+        <link rel="stylesheet" href="css/leaflet.photon.css?v=20261207a">
+        <link rel="stylesheet" href="css/leaflet-measure.css?v=20261207a">
         <style>
         html, body, #map {
             width: 100%;
@@ -59,66 +59,66 @@
     <body>
         <div id="map">
         </div>
-        <script src="js/qgis2web_expressions.js?v=20261203a"></script>
-        <script src="js/leaflet.js?v=20261203a"></script>
+        <script src="js/qgis2web_expressions.js?v=20261207a"></script>
+        <script src="js/leaflet.js?v=20261207a"></script>
         <script>(function(){var g=L.Polygon.prototype.getCenter;L.Polygon.prototype.getCenter=function(){var p=this.feature&&this.feature.properties;if(p&&p._ly!=null&&p._lx!=null)return L.latLng(p._ly,p._lx);return g.apply(this,arguments);};})();</script>
         <script>L.GeoJSON.prototype._setLayerStyle=function(l,s){if(typeof s==="function"){s=s(l.feature)||{stroke:false,fill:false,interactive:false};}if(l.setStyle){l.setStyle(s);}};</script>
-        <script src="js/L.Control.Layers.Tree.min.js?v=20261203a"></script>
-        <script src="js/L.Control.Locate.min.js?v=20261203a"></script>
-        <script src="js/leaflet.rotatedMarker.js?v=20261203a"></script>
-        <script src="js/leaflet.pattern.js?v=20261203a"></script>
-        <script src="js/leaflet-hash.js?v=20261203a"></script>
-        <script src="js/Autolinker.min.js?v=20261203a"></script>
-        <script src="js/rbush.min.js?v=20261203a"></script>
-        <script src="js/labelgun.min.js?v=20261203a"></script>
-        <script src="js/labels.js?v=20261203a"></script><script>window.resetLabels=function(){};</script>
-        <script src="js/leaflet.photon.js?v=20261203a"></script>
-        <script src="js/leaflet-measure.js?v=20261203a"></script>
-        <script src="data/_1.js?v=20261203a"></script>
-        <script src="data/_2.js?v=20261203a"></script>
-        <script src="data/__3.js?v=20261203a"></script>
-        <script src="data/_4.js?v=20261203a"></script>
-        <script src="data/3_5.js?v=20261203a"></script>
-        <script src="data/_6.js?v=20261203a"></script>
-        <script src="data/_7.js?v=20261203a"></script>
-        <script src="data/_8.js?v=20261203a"></script>
-        <script src="data/_9.js?v=20261203a"></script>
-        <script src="data/3_10.js?v=20261203a"></script>
-        <script src="data/_11.js?v=20261203a"></script>
-        <script src="data/_12.js?v=20261203a"></script>
-        <script src="data/_13.js?v=20261203a"></script>
-        <script src="data/3_14.js?v=20261203a"></script>
-        <script src="data/_15.js?v=20261203a"></script>
-        <script src="data/33_16.js?v=20261203a"></script>
-        <script src="data/_17.js?v=20261203a"></script>
-        <script src="data/3_18.js?v=20261203a"></script>
-        <script src="data/_19.js?v=20261203a"></script>
-        <script src="data/3_20.js?v=20261203a"></script>
-        <script src="data/_21.js?v=20261203a"></script>
-        <script src="data/20262024_22.js?v=20261203a"></script>
-        <script src="data/_23.js?v=20261203a"></script>
-        <script src="data/_24.js?v=20261203a"></script>
-        <script src="data/12_25.js?v=20261203a"></script>
-        <script src="data/12_26.js?v=20261203a"></script>
-        <script src="data/12_27.js?v=20261203a"></script>
-        <script src="data/312_28.js?v=20261203a"></script>
-        <script src="data/3_29.js?v=20261203a"></script>
-        <script src="data/_30.js?v=20261203a"></script>
-        <script src="data/345_31.js?v=20261203a"></script>
-        <script src="data/_32.js?v=20261203a"></script>
-        <script src="data/20252024_33.js?v=20261203a"></script>
-        <script src="data/2025RDNA5_34.js?v=20261203a"></script>
-        <script src="data/2025_35.js?v=20261203a"></script>
-        <script src="data/2025_36.js?v=20261203a"></script>
-        <script src="data/2025_37.js?v=20261203a"></script>
-        <script src="data/2025_38.js?v=20261203a"></script>
-        <script src="data/2025_39.js?v=20261203a"></script>
-        <script src="data/_40.js?v=20261203a"></script>
-        <script src="data/_41.js?v=20261203a"></script>
-        <script src="data/_42.js?v=20261203a"></script>
-        <script src="data/_43.js?v=20261203a"></script>
-        <script src="data/_44.js?v=20261203a"></script>
-        <script src="data/_45.js?v=20261203a"></script>
+        <script src="js/L.Control.Layers.Tree.min.js?v=20261207a"></script>
+        <script src="js/L.Control.Locate.min.js?v=20261207a"></script>
+        <script src="js/leaflet.rotatedMarker.js?v=20261207a"></script>
+        <script src="js/leaflet.pattern.js?v=20261207a"></script>
+        <script src="js/leaflet-hash.js?v=20261207a"></script>
+        <script src="js/Autolinker.min.js?v=20261207a"></script>
+        <script src="js/rbush.min.js?v=20261207a"></script>
+        <script src="js/labelgun.min.js?v=20261207a"></script>
+        <script src="js/labels.js?v=20261207a"></script><script>window.resetLabels=function(){};</script>
+        <script src="js/leaflet.photon.js?v=20261207a"></script>
+        <script src="js/leaflet-measure.js?v=20261207a"></script>
+        <script src="data/_1.js?v=20261207a"></script>
+        <script src="data/_2.js?v=20261207a"></script>
+        <script src="data/__3.js?v=20261207a"></script>
+        <script src="data/_4.js?v=20261207a"></script>
+        <script src="data/3_5.js?v=20261207a"></script>
+        <script src="data/_6.js?v=20261207a"></script>
+        <script src="data/_7.js?v=20261207a"></script>
+        <script src="data/_8.js?v=20261207a"></script>
+        <script src="data/_9.js?v=20261207a"></script>
+        <script src="data/3_10.js?v=20261207a"></script>
+        <script src="data/_11.js?v=20261207a"></script>
+        <script src="data/_12.js?v=20261207a"></script>
+        <script src="data/_13.js?v=20261207a"></script>
+        <script src="data/3_14.js?v=20261207a"></script>
+        <script src="data/_15.js?v=20261207a"></script>
+        <script src="data/33_16.js?v=20261207a"></script>
+        <script src="data/_17.js?v=20261207a"></script>
+        <script src="data/3_18.js?v=20261207a"></script>
+        <script src="data/_19.js?v=20261207a"></script>
+        <script src="data/3_20.js?v=20261207a"></script>
+        <script src="data/_21.js?v=20261207a"></script>
+        <script src="data/20262024_22.js?v=20261207a"></script>
+        <script src="data/_23.js?v=20261207a"></script>
+        <script src="data/_24.js?v=20261207a"></script>
+        <script src="data/12_25.js?v=20261207a"></script>
+        <script src="data/12_26.js?v=20261207a"></script>
+        <script src="data/12_27.js?v=20261207a"></script>
+        <script src="data/312_28.js?v=20261207a"></script>
+        <script src="data/3_29.js?v=20261207a"></script>
+        <script src="data/_30.js?v=20261207a"></script>
+        <script src="data/345_31.js?v=20261207a"></script>
+        <script src="data/_32.js?v=20261207a"></script>
+        <script src="data/20252024_33.js?v=20261207a"></script>
+        <script src="data/2025RDNA5_34.js?v=20261207a"></script>
+        <script src="data/2025_35.js?v=20261207a"></script>
+        <script src="data/2025_36.js?v=20261207a"></script>
+        <script src="data/2025_37.js?v=20261207a"></script>
+        <script src="data/2025_38.js?v=20261207a"></script>
+        <script src="data/2025_39.js?v=20261207a"></script>
+        <script src="data/_40.js?v=20261207a"></script>
+        <script src="data/_41.js?v=20261207a"></script>
+        <script src="data/_42.js?v=20261207a"></script>
+        <script src="data/_43.js?v=20261207a"></script>
+        <script src="data/_44.js?v=20261207a"></script>
+        <script src="data/_45.js?v=20261207a"></script>
         <script>
         var map = L.map('map', {
             zoomControl:false, maxZoom:28, minZoom:1
@@ -1077,11 +1077,11 @@
                 weight: 1.0, 
                 fill: true,
                 fillOpacity: 1,
-                fillColor: 'rgba(206,123,222,1.0)',
+                fillColor: 'rgba(188,92,206,1.0)',
                 interactive: true,
             }
             }
-            if (feature.properties['incl_bar'] >= 15.000000 && feature.properties['incl_bar'] <= 18.300000 ) {
+            if (feature.properties['incl_bar'] >= 10.000000 && feature.properties['incl_bar'] <= 14.100000 ) {
                 return {
                 pane: 'pane__4',
                 opacity: 1,
@@ -1762,7 +1762,7 @@
         }
 
         function style__6_0(feature) {
-            if (feature.properties['fin_unaw'] >= 6.900000 && feature.properties['fin_unaw'] <= 10.000000 ) {
+            if (feature.properties['fin_unaw'] >= 7.100000 && feature.properties['fin_unaw'] <= 10.000000 ) {
                 return {
                 pane: 'pane__6',
                 opacity: 1,
@@ -1788,7 +1788,7 @@
                 weight: 1.0, 
                 fill: true,
                 fillOpacity: 1,
-                fillColor: 'rgba(206,123,222,1.0)',
+                fillColor: 'rgba(216,138,230,1.0)',
                 interactive: true,
             }
             }
@@ -1803,11 +1803,11 @@
                 weight: 1.0, 
                 fill: true,
                 fillOpacity: 1,
-                fillColor: 'rgba(169,61,189,1.0)',
+                fillColor: 'rgba(188,92,206,1.0)',
                 interactive: true,
             }
             }
-            if (feature.properties['fin_unaw'] >= 30.000000 && feature.properties['fin_unaw'] <= 39.200000 ) {
+            if (feature.properties['fin_unaw'] >= 40.000000 && feature.properties['fin_unaw'] <= 41.200000 ) {
                 return {
                 pane: 'pane__6',
                 opacity: 1,
@@ -2199,7 +2199,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['fin_cond'] >= 20.000000 && feature.properties['fin_cond'] <= 21.700000 ) {
+            if (feature.properties['fin_cond'] >= 20.000000 && feature.properties['fin_cond'] <= 20.600000 ) {
                 return {
                 pane: 'pane__7',
                 opacity: 1,
@@ -2531,7 +2531,7 @@
         }
 
         function style__8_0(feature) {
-            if (feature.properties['fin_appl'] >= 0 && feature.properties['fin_appl'] < 20 ) {
+            if (feature.properties['fin_appl'] >= 16.000000 && feature.properties['fin_appl'] <= 20.000000 ) {
                 return {
                 pane: 'pane__8',
                 opacity: 1,
@@ -2546,7 +2546,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['fin_appl'] >= 20 && feature.properties['fin_appl'] < 25 ) {
+            if (feature.properties['fin_appl'] >= 20.000000 && feature.properties['fin_appl'] <= 25.000000 ) {
                 return {
                 pane: 'pane__8',
                 opacity: 1,
@@ -2561,7 +2561,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['fin_appl'] >= 25 && feature.properties['fin_appl'] < 30 ) {
+            if (feature.properties['fin_appl'] >= 25.000000 && feature.properties['fin_appl'] <= 30.000000 ) {
                 return {
                 pane: 'pane__8',
                 opacity: 1,
@@ -2576,7 +2576,22 @@
                 interactive: true,
             }
             }
-            if (feature.properties['fin_appl'] >= 30 && feature.properties['fin_appl'] <= 100 ) {
+            if (feature.properties['fin_appl'] >= 30.000000 && feature.properties['fin_appl'] <= 35.000000 ) {
+                return {
+                pane: 'pane__8',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(159,46,181,1.0)',
+                interactive: true,
+            }
+            }
+            if (feature.properties['fin_appl'] >= 35.000000 && feature.properties['fin_appl'] <= 37.100000 ) {
                 return {
                 pane: 'pane__8',
                 opacity: 1,
@@ -2908,7 +2923,7 @@
         }
 
         function style__9_0(feature) {
-            if (feature.properties['bso_cont'] >= 4.400000 && feature.properties['bso_cont'] <= 5.000000 ) {
+            if (feature.properties['bso_cont'] >= 3.600000 && feature.properties['bso_cont'] <= 5.000000 ) {
                 return {
                 pane: 'pane__9',
                 opacity: 1,
@@ -2938,7 +2953,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['bso_cont'] >= 10.000000 && feature.properties['bso_cont'] <= 13.100000 ) {
+            if (feature.properties['bso_cont'] >= 10.000000 && feature.properties['bso_cont'] <= 13.900000 ) {
                 return {
                 pane: 'pane__9',
                 opacity: 1,
@@ -3271,21 +3286,6 @@
 
         function style_3_10_0(feature) {
             switch(String(feature.properties['decmech_1'])) {
-                case 'Бізнес-ради або дорадчі органи за участі представників бізнесу':
-                    return {
-                pane: 'pane_3_10',
-                opacity: 1,
-                color: 'rgba(95,95,95,1.0)',
-                dashArray: '',
-                lineCap: 'butt',
-                lineJoin: 'miter',
-                weight: 1.0, 
-                fill: true,
-                fillOpacity: 1,
-                fillColor: 'rgba(59,236,157,1.0)',
-                interactive: true,
-            }
-                    break;
                 case 'Зустрічі або форуми для діалогу між бізнес-асоціаціями та органами влади':
                     return {
                 pane: 'pane_3_10',
@@ -3619,7 +3619,7 @@
         }
 
         function style__11_0(feature) {
-            if (feature.properties['dec_aware'] >= 25.600000 && feature.properties['dec_aware'] <= 30.000000 ) {
+            if (feature.properties['dec_aware'] >= 24.500000 && feature.properties['dec_aware'] <= 25.000000 ) {
                 return {
                 pane: 'pane__11',
                 opacity: 1,
@@ -3634,6 +3634,21 @@
                 interactive: true,
             }
             }
+            if (feature.properties['dec_aware'] >= 25.000000 && feature.properties['dec_aware'] <= 30.000000 ) {
+                return {
+                pane: 'pane__11',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(206,123,222,1.0)',
+                interactive: true,
+            }
+            }
             if (feature.properties['dec_aware'] >= 30.000000 && feature.properties['dec_aware'] <= 35.000000 ) {
                 return {
                 pane: 'pane__11',
@@ -3645,11 +3660,11 @@
                 weight: 1.0, 
                 fill: true,
                 fillOpacity: 1,
-                fillColor: 'rgba(188,92,206,1.0)',
+                fillColor: 'rgba(169,61,189,1.0)',
                 interactive: true,
             }
             }
-            if (feature.properties['dec_aware'] >= 35.000000 && feature.properties['dec_aware'] <= 38.200000 ) {
+            if (feature.properties['dec_aware'] >= 35.000000 && feature.properties['dec_aware'] <= 38.900000 ) {
                 return {
                 pane: 'pane__11',
                 opacity: 1,
@@ -3981,7 +3996,7 @@
         }
 
         function style__12_0(feature) {
-            if (feature.properties['one_win'] >= 15.200000 && feature.properties['one_win'] <= 20.000000 ) {
+            if (feature.properties['one_win'] >= 15.100000 && feature.properties['one_win'] <= 20.000000 ) {
                 return {
                 pane: 'pane__12',
                 opacity: 1,
@@ -4123,7 +4138,7 @@
                     feature: feature,
                     variables: {}
                 };
-                return L.marker(latlng, {pane: 'pane__13', icon: L.icon({iconUrl: 'markers/diia.svg?v=20261203a', iconSize: [26, 26], iconAnchor: [13, 13], popupAnchor: [0, -13]})});
+                return L.marker(latlng, {pane: 'pane__13', icon: L.icon({iconUrl: 'markers/diia.svg?v=20261207a', iconSize: [26, 26], iconAnchor: [13, 13], popupAnchor: [0, -13]})});
             },
         });
         bounds_group.addLayer(layer__13);
@@ -4779,7 +4794,7 @@
         }
 
         function style__15_0(feature) {
-            if (feature.properties['prog_fit'] >= 29.100000 && feature.properties['prog_fit'] <= 30.000000 ) {
+            if (feature.properties['prog_fit'] >= 29.900000 && feature.properties['prog_fit'] <= 30.000000 ) {
                 return {
                 pane: 'pane__15',
                 opacity: 1,
@@ -4794,7 +4809,22 @@
                 interactive: true,
             }
             }
-            if (feature.properties['prog_fit'] >= 30.000000 && feature.properties['prog_fit'] <= 40.000000 ) {
+            if (feature.properties['prog_fit'] >= 30.000000 && feature.properties['prog_fit'] <= 35.000000 ) {
+                return {
+                pane: 'pane__15',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(216,138,230,1.0)',
+                interactive: true,
+            }
+            }
+            if (feature.properties['prog_fit'] >= 35.000000 && feature.properties['prog_fit'] <= 40.000000 ) {
                 return {
                 pane: 'pane__15',
                 opacity: 1,
@@ -4809,7 +4839,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['prog_fit'] >= 40.000000 && feature.properties['prog_fit'] <= 46.000000 ) {
+            if (feature.properties['prog_fit'] >= 45.000000 && feature.properties['prog_fit'] <= 45.700000 ) {
                 return {
                 pane: 'pane__15',
                 opacity: 1,
@@ -5505,7 +5535,7 @@
         }
 
         function style__17_0(feature) {
-            if (feature.properties['prog_appl'] >= 8.500000 && feature.properties['prog_appl'] <= 10.000000 ) {
+            if (feature.properties['prog_appl'] >= 8.400000 && feature.properties['prog_appl'] <= 10.000000 ) {
                 return {
                 pane: 'pane__17',
                 opacity: 1,
@@ -5550,7 +5580,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['prog_appl'] >= 30.000000 && feature.properties['prog_appl'] <= 34.100000 ) {
+            if (feature.properties['prog_appl'] >= 30.000000 && feature.properties['prog_appl'] <= 32.700000 ) {
                 return {
                 pane: 'pane__17',
                 opacity: 1,
@@ -6216,7 +6246,7 @@
         }
 
         function style__19_0(feature) {
-            if (feature.properties['supp_long'] >= 33.400000 && feature.properties['supp_long'] <= 40.000000 ) {
+            if (feature.properties['supp_long'] >= 32.600000 && feature.properties['supp_long'] <= 40.000000 ) {
                 return {
                 pane: 'pane__19',
                 opacity: 1,
@@ -6246,7 +6276,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['supp_long'] >= 50.000000 && feature.properties['supp_long'] <= 55.800000 ) {
+            if (feature.properties['supp_long'] >= 50.000000 && feature.properties['supp_long'] <= 55.300000 ) {
                 return {
                 pane: 'pane__19',
                 opacity: 1,
@@ -6927,7 +6957,7 @@
         }
 
         function style__21_0(feature) {
-            if (feature.properties['compt_try'] >= 50.200000 && feature.properties['compt_try'] <= 60.000000 ) {
+            if (feature.properties['compt_try'] >= 50.000000 && feature.properties['compt_try'] <= 60.000000 ) {
                 return {
                 pane: 'pane__21',
                 opacity: 1,
@@ -6957,7 +6987,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['compt_try'] >= 70.000000 && feature.properties['compt_try'] <= 71.600000 ) {
+            if (feature.properties['compt_try'] >= 70.000000 && feature.properties['compt_try'] <= 70.600000 ) {
                 return {
                 pane: 'pane__21',
                 opacity: 1,
@@ -7289,7 +7319,7 @@
         }
 
         function style_20262024_22_0(feature) {
-            if (feature.properties['buy_lower'] >= 57.100000 && feature.properties['buy_lower'] <= 60.000000 ) {
+            if (feature.properties['buy_lower'] >= 58.000000 && feature.properties['buy_lower'] <= 60.000000 ) {
                 return {
                 pane: 'pane_20262024_22',
                 opacity: 1,
@@ -7304,7 +7334,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['buy_lower'] >= 60.000000 && feature.properties['buy_lower'] <= 65.000000 ) {
+            if (feature.properties['buy_lower'] >= 60.000000 && feature.properties['buy_lower'] <= 70.000000 ) {
                 return {
                 pane: 'pane_20262024_22',
                 opacity: 1,
@@ -7315,11 +7345,11 @@
                 weight: 1.0, 
                 fill: true,
                 fillOpacity: 1,
-                fillColor: 'rgba(216,138,230,1.0)',
+                fillColor: 'rgba(206,123,222,1.0)',
                 interactive: true,
             }
             }
-            if (feature.properties['buy_lower'] >= 65.000000 && feature.properties['buy_lower'] <= 70.000000 ) {
+            if (feature.properties['buy_lower'] >= 70.000000 && feature.properties['buy_lower'] <= 80.000000 ) {
                 return {
                 pane: 'pane_20262024_22',
                 opacity: 1,
@@ -7330,26 +7360,11 @@
                 weight: 1.0, 
                 fill: true,
                 fillOpacity: 1,
-                fillColor: 'rgba(188,92,206,1.0)',
+                fillColor: 'rgba(169,61,189,1.0)',
                 interactive: true,
             }
             }
-            if (feature.properties['buy_lower'] >= 70.000000 && feature.properties['buy_lower'] <= 75.000000 ) {
-                return {
-                pane: 'pane_20262024_22',
-                opacity: 1,
-                color: 'rgba(35,35,35,1.0)',
-                dashArray: '',
-                lineCap: 'butt',
-                lineJoin: 'miter',
-                weight: 1.0, 
-                fill: true,
-                fillOpacity: 1,
-                fillColor: 'rgba(159,46,181,1.0)',
-                interactive: true,
-            }
-            }
-            if (feature.properties['buy_lower'] >= 75.000000 && feature.properties['buy_lower'] <= 79.500000 ) {
+            if (feature.properties['buy_lower'] >= 80.000000 && feature.properties['buy_lower'] <= 83.000000 ) {
                 return {
                 pane: 'pane_20262024_22',
                 opacity: 1,
@@ -7726,7 +7741,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['cust_lost'] >= 50.000000 && feature.properties['cust_lost'] <= 57.700000 ) {
+            if (feature.properties['cust_lost'] >= 50.000000 && feature.properties['cust_lost'] <= 54.900000 ) {
                 return {
                 pane: 'pane__23',
                 opacity: 1,
@@ -8088,7 +8103,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['auto_nofin'] >= 20.000000 && feature.properties['auto_nofin'] <= 24.800000 ) {
+            if (feature.properties['auto_nofin'] >= 20.000000 && feature.properties['auto_nofin'] <= 24.500000 ) {
                 return {
                 pane: 'pane__24',
                 opacity: 1,
@@ -8420,7 +8435,7 @@
         }
 
         function style_12_25_0(feature) {
-            if (feature.properties['pwr_down'] >= 53.100000 && feature.properties['pwr_down'] <= 55.000000 ) {
+            if (feature.properties['pwr_down'] >= 51.900000 && feature.properties['pwr_down'] <= 55.000000 ) {
                 return {
                 pane: 'pane_12_25',
                 opacity: 1,
@@ -8446,11 +8461,26 @@
                 weight: 1.0, 
                 fill: true,
                 fillOpacity: 1,
-                fillColor: 'rgba(188,92,206,1.0)',
+                fillColor: 'rgba(206,123,222,1.0)',
                 interactive: true,
             }
             }
-            if (feature.properties['pwr_down'] >= 60.000000 && feature.properties['pwr_down'] <= 64.900000 ) {
+            if (feature.properties['pwr_down'] >= 60.000000 && feature.properties['pwr_down'] <= 65.000000 ) {
+                return {
+                pane: 'pane_12_25',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(169,61,189,1.0)',
+                interactive: true,
+            }
+            }
+            if (feature.properties['pwr_down'] >= 65.000000 && feature.properties['pwr_down'] <= 67.700000 ) {
                 return {
                 pane: 'pane_12_25',
                 opacity: 1,
@@ -8782,7 +8812,7 @@
         }
 
         function style_12_26_0(feature) {
-            if (feature.properties['sec_down'] >= 46.700000 && feature.properties['sec_down'] <= 50.000000 ) {
+            if (feature.properties['sec_down'] >= 47.600000 && feature.properties['sec_down'] <= 50.000000 ) {
                 return {
                 pane: 'pane_12_26',
                 opacity: 1,
@@ -8808,7 +8838,7 @@
                 weight: 1.0, 
                 fill: true,
                 fillOpacity: 1,
-                fillColor: 'rgba(216,138,230,1.0)',
+                fillColor: 'rgba(206,123,222,1.0)',
                 interactive: true,
             }
             }
@@ -8823,26 +8853,11 @@
                 weight: 1.0, 
                 fill: true,
                 fillOpacity: 1,
-                fillColor: 'rgba(188,92,206,1.0)',
+                fillColor: 'rgba(169,61,189,1.0)',
                 interactive: true,
             }
             }
-            if (feature.properties['sec_down'] >= 60.000000 && feature.properties['sec_down'] <= 65.000000 ) {
-                return {
-                pane: 'pane_12_26',
-                opacity: 1,
-                color: 'rgba(35,35,35,1.0)',
-                dashArray: '',
-                lineCap: 'butt',
-                lineJoin: 'miter',
-                weight: 1.0, 
-                fill: true,
-                fillOpacity: 1,
-                fillColor: 'rgba(159,46,181,1.0)',
-                interactive: true,
-            }
-            }
-            if (feature.properties['sec_down'] >= 65.000000 && feature.properties['sec_down'] <= 65.100000 ) {
+            if (feature.properties['sec_down'] >= 60.000000 && feature.properties['sec_down'] <= 63.100000 ) {
                 return {
                 pane: 'pane_12_26',
                 opacity: 1,
@@ -10209,7 +10224,7 @@
         }
 
         function style__30_0(feature) {
-            if (feature.properties['vac_diff'] >= 15.600000 && feature.properties['vac_diff'] <= 20.000000 ) {
+            if (feature.properties['vac_diff'] >= 22.400000 && feature.properties['vac_diff'] <= 25.000000 ) {
                 return {
                 pane: 'pane__30',
                 opacity: 1,
@@ -10224,21 +10239,6 @@
                 interactive: true,
             }
             }
-            if (feature.properties['vac_diff'] >= 20.000000 && feature.properties['vac_diff'] <= 25.000000 ) {
-                return {
-                pane: 'pane__30',
-                opacity: 1,
-                color: 'rgba(35,35,35,1.0)',
-                dashArray: '',
-                lineCap: 'butt',
-                lineJoin: 'miter',
-                weight: 1.0, 
-                fill: true,
-                fillOpacity: 1,
-                fillColor: 'rgba(216,138,230,1.0)',
-                interactive: true,
-            }
-            }
             if (feature.properties['vac_diff'] >= 25.000000 && feature.properties['vac_diff'] <= 30.000000 ) {
                 return {
                 pane: 'pane__30',
@@ -10250,7 +10250,7 @@
                 weight: 1.0, 
                 fill: true,
                 fillOpacity: 1,
-                fillColor: 'rgba(188,92,206,1.0)',
+                fillColor: 'rgba(206,123,222,1.0)',
                 interactive: true,
             }
             }
@@ -10265,11 +10265,11 @@
                 weight: 1.0, 
                 fill: true,
                 fillOpacity: 1,
-                fillColor: 'rgba(159,46,181,1.0)',
+                fillColor: 'rgba(169,61,189,1.0)',
                 interactive: true,
             }
             }
-            if (feature.properties['vac_diff'] >= 35.000000 && feature.properties['vac_diff'] <= 39.800000 ) {
+            if (feature.properties['vac_diff'] >= 35.000000 && feature.properties['vac_diff'] <= 39.400000 ) {
                 return {
                 pane: 'pane__30',
                 opacity: 1,
@@ -10966,7 +10966,7 @@
         }
 
         function style__32_0(feature) {
-            if (feature.properties['plan_cut'] >= 4.800000 && feature.properties['plan_cut'] <= 5.000000 ) {
+            if (feature.properties['plan_cut'] >= 4.600000 && feature.properties['plan_cut'] <= 10.000000 ) {
                 return {
                 pane: 'pane__32',
                 opacity: 1,
@@ -10981,7 +10981,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['plan_cut'] >= 5.000000 && feature.properties['plan_cut'] <= 10.000000 ) {
+            if (feature.properties['plan_cut'] >= 10.000000 && feature.properties['plan_cut'] <= 20.000000 ) {
                 return {
                 pane: 'pane__32',
                 opacity: 1,
@@ -10992,26 +10992,11 @@
                 weight: 1.0, 
                 fill: true,
                 fillOpacity: 1,
-                fillColor: 'rgba(206,123,222,1.0)',
+                fillColor: 'rgba(188,92,206,1.0)',
                 interactive: true,
             }
             }
-            if (feature.properties['plan_cut'] >= 10.000000 && feature.properties['plan_cut'] <= 15.000000 ) {
-                return {
-                pane: 'pane__32',
-                opacity: 1,
-                color: 'rgba(35,35,35,1.0)',
-                dashArray: '',
-                lineCap: 'butt',
-                lineJoin: 'miter',
-                weight: 1.0, 
-                fill: true,
-                fillOpacity: 1,
-                fillColor: 'rgba(169,61,189,1.0)',
-                interactive: true,
-            }
-            }
-            if (feature.properties['plan_cut'] >= 15.000000 && feature.properties['plan_cut'] <= 19.800000 ) {
+            if (feature.properties['plan_cut'] >= 20.000000 && feature.properties['plan_cut'] <= 20.300000 ) {
                 return {
                 pane: 'pane__32',
                 opacity: 1,
@@ -11343,7 +11328,7 @@
         }
 
         function style_20252024_33_0(feature) {
-            if (feature.properties['inc_down'] >= 26.400000 && feature.properties['inc_down'] <= 30.000000 ) {
+            if (feature.properties['inc_down'] >= 27.400000 && feature.properties['inc_down'] <= 30.000000 ) {
                 return {
                 pane: 'pane_20252024_33',
                 opacity: 1,
@@ -11403,7 +11388,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['inc_down'] >= 60.000000 && feature.properties['inc_down'] <= 66.300000 ) {
+            if (feature.properties['inc_down'] >= 60.000000 && feature.properties['inc_down'] <= 67.200000 ) {
                 return {
                 pane: 'pane_20252024_33',
                 opacity: 1,
@@ -14908,7 +14893,7 @@
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/st0.svg?v=20261203a',
+            iconUrl: 'markers/st0.svg?v=20261207a',
             iconSize: [13, 13], iconAnchor: [6, 6], popupAnchor: [0, -6]
         }),
                 interactive: true,
@@ -14920,7 +14905,7 @@
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/st1.svg?v=20261203a',
+            iconUrl: 'markers/st1.svg?v=20261207a',
             iconSize: [13, 13], iconAnchor: [6, 6], popupAnchor: [0, -6]
         }),
                 interactive: true,
@@ -14932,7 +14917,7 @@
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/st2.svg?v=20261203a',
+            iconUrl: 'markers/st2.svg?v=20261207a',
             iconSize: [13, 13], iconAnchor: [6, 6], popupAnchor: [0, -6]
         }),
                 interactive: true,
@@ -14944,7 +14929,7 @@
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/st2.svg?v=20261203a',
+            iconUrl: 'markers/st2.svg?v=20261207a',
             iconSize: [13, 13], iconAnchor: [6, 6], popupAnchor: [0, -6]
         }),
                 interactive: true,
@@ -14956,7 +14941,7 @@
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/st2.svg?v=20261203a',
+            iconUrl: 'markers/st2.svg?v=20261207a',
             iconSize: [13, 13], iconAnchor: [6, 6], popupAnchor: [0, -6]
         }),
                 interactive: true,
@@ -14968,7 +14953,7 @@
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/st2.svg?v=20261203a',
+            iconUrl: 'markers/st2.svg?v=20261207a',
             iconSize: [13, 13], iconAnchor: [6, 6], popupAnchor: [0, -6]
         }),
                 interactive: true,
@@ -14980,7 +14965,7 @@
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/st3.svg?v=20261203a',
+            iconUrl: 'markers/st3.svg?v=20261207a',
             iconSize: [13, 13], iconAnchor: [6, 6], popupAnchor: [0, -6]
         }),
                 interactive: true,
@@ -14992,7 +14977,7 @@
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/st3.svg?v=20261203a',
+            iconUrl: 'markers/st3.svg?v=20261207a',
             iconSize: [13, 13], iconAnchor: [6, 6], popupAnchor: [0, -6]
         }),
                 interactive: true,
@@ -15004,7 +14989,7 @@
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/st4.svg?v=20261203a',
+            iconUrl: 'markers/st4.svg?v=20261207a',
             iconSize: [10, 10], iconAnchor: [5, 5], popupAnchor: [0, -6]
         }),
                 interactive: true,
@@ -15016,7 +15001,7 @@
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/st4.svg?v=20261203a',
+            iconUrl: 'markers/st4.svg?v=20261207a',
             iconSize: [10, 10], iconAnchor: [5, 5], popupAnchor: [0, -6]
         }),
                 interactive: true,
@@ -15028,7 +15013,7 @@
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/st4.svg?v=20261203a',
+            iconUrl: 'markers/st4.svg?v=20261207a',
             iconSize: [10, 10], iconAnchor: [5, 5], popupAnchor: [0, -6]
         }),
                 interactive: true,
@@ -15232,12 +15217,12 @@
         });
         var overlaysTree = [
             {label: '<span class="sw" style="background:rgb(231,76,14);border-color:rgb(227,26,28)"></span> Окуповані території (24.11.2026)', layer: layer__45},
-        {label: '<b>Загальний огляд економіки</b>',  selectAllCheckbox: true, children: [
+        {label: '<b>Загальний огляд економіки</b>', collapsed: true, selectAllCheckbox: true, children: [
             {label: '<span class="emoji-legend">🏭</span> Індустріальні парки', layer: layer__44},
-            {label: 'Залізничні станції<br /><table><tr><td style="text-align: center;"><img src="markers/st0.svg?v=20261203a" width="13" height="13" /></td><td>Велика дільнична</td></tr><tr><td style="text-align: center;"><img src="markers/st1.svg?v=20261203a" width="13" height="13" /></td><td>Велика сортувальна</td></tr><tr><td style="text-align: center;"><img src="markers/st2.svg?v=20261203a" width="13" height="13" /></td><td>Вузлова</td></tr><tr><td style="text-align: center;"><img src="markers/st3.svg?v=20261203a" width="13" height="13" /></td><td>Магістральний вузол</td></tr><tr><td style="text-align: center;"><img src="markers/st4.svg?v=20261203a" width="13" height="13" /></td><td>Портова</td></tr></table>', layer: layer__43},
-            {label: 'Пункти перетину кордону<br /><table><tr><td style="text-align: center;"><img src="legend/_42_автомобільний0.png?v=20261203a" /></td><td>автомобільний</td></tr><tr><td style="text-align: center;"><img src="legend/_42_порт1.png?v=20261203a" /></td><td>порт</td></tr><tr><td style="text-align: center;"><img src="legend/_42_залізничний2.png?v=20261203a" /></td><td>залізничний</td></tr></table>', layer: layer__42},
-            {label: '<img src="legend/_41.png?v=20261203a" /> Залізничні шляхи', layer: layer__41},
-            {label: 'Автомобільні шляхи<br /><table><tr><td style="text-align: center;"><img src="legend/_40_міжнародні0.png?v=20261203a" /></td><td>міжнародні</td></tr><tr><td style="text-align: center;"><img src="legend/_40_національні1.png?v=20261203a" /></td><td>національні</td></tr><tr><td style="text-align: center;"><img src="legend/_40_регіональні2.png?v=20261203a" /></td><td>регіональні</td></tr></table>', layer: layer__40},
+            {label: 'Залізничні станції<br /><table><tr><td style="text-align: center;"><img src="markers/st0.svg?v=20261207a" width="13" height="13" /></td><td>Велика дільнична</td></tr><tr><td style="text-align: center;"><img src="markers/st1.svg?v=20261207a" width="13" height="13" /></td><td>Велика сортувальна</td></tr><tr><td style="text-align: center;"><img src="markers/st2.svg?v=20261207a" width="13" height="13" /></td><td>Вузлова</td></tr><tr><td style="text-align: center;"><img src="markers/st3.svg?v=20261207a" width="13" height="13" /></td><td>Магістральний вузол</td></tr><tr><td style="text-align: center;"><img src="markers/st4.svg?v=20261207a" width="13" height="13" /></td><td>Портова</td></tr></table>', layer: layer__43},
+            {label: 'Пункти перетину кордону<br /><table><tr><td style="text-align: center;"><img src="legend/_42_автомобільний0.png?v=20261207a" /></td><td>автомобільний</td></tr><tr><td style="text-align: center;"><img src="legend/_42_порт1.png?v=20261207a" /></td><td>порт</td></tr><tr><td style="text-align: center;"><img src="legend/_42_залізничний2.png?v=20261207a" /></td><td>залізничний</td></tr></table>', layer: layer__42},
+            {label: '<img src="legend/_41.png?v=20261207a" /> Залізничні шляхи', layer: layer__41},
+            {label: 'Автомобільні шляхи<br /><table><tr><td style="text-align: center;"><img src="legend/_40_міжнародні0.png?v=20261207a" /></td><td>міжнародні</td></tr><tr><td style="text-align: center;"><img src="legend/_40_національні1.png?v=20261207a" /></td><td>національні</td></tr><tr><td style="text-align: center;"><img src="legend/_40_регіональні2.png?v=20261207a" /></td><td>регіональні</td></tr></table>', layer: layer__40},
             {label: 'Кількість ММСП (в т.ч. ФОП) станом на 2025 р.', layer: layer_2025_39},
             {label: 'Кількість осіб, які офіційно працевлаштовані у ММСП станом на 2025 р., осіб', layer: layer_2025_38},
             {label: 'Обсяг реалізованої продукції (товарів та послуг) ММСП станом на 2025 р., грн/особу', layer: layer_2025_37},
@@ -15272,21 +15257,21 @@
             {label: 'Частка опитаних ММСП, які повідомляють про відповідність доступних їм програм підтримки фактичним потребам їхнього бізнесу, %', layer: layer__15},
             {label: 'Топ-3 найбільш корисних типів підтримки з боку держави або донорів, % опитаних ММСП', layer: layer_3_14},]},
         {label: '<b>Взаємодія з ОМС та організаціями підтримки бізнесу</b>', collapsed: true, selectAllCheckbox: true, children: [
-            {label: '<img src="markers/diia.svg?v=20261203a" width="16" height="16" /> Центри підтримки підприємців Дія.Бізнес', layer: layer__13},
+            {label: '<img src="markers/diia.svg?v=20261207a" width="16" height="16" /> Центри підтримки підприємців Дія.Бізнес', layer: layer__13},
             {label: 'Частка респондентів, які повідомляють про обізнаність з наявністю в ОМС/ВА особи або підрозділу, який консультує підприємців щодо програм підтримки, %', layer: layer__12},
             {label: 'Частка респондентів, які обізнані з можливостями бізнесу взаємодіяти з органами влади та впливати на рішення щодо політик, регулювання і послуг, які стосуються бізнесу, %', layer: layer__11},
             {label: 'Топ-3 найбільш згадувані респондентами механізми впливу на формування політик, % ММСП, що обізнані з можливостями бізнесу взаємодіяти з органами влади', layer: layer_3_10},
             {label: 'Частка респондентів, які мали досвід звернення до організацій підтримки бізнесу, %', layer: layer__9},]},
-        {label: '<b>Доступ до фінансування</b>',  selectAllCheckbox: true, children: [
+        {label: '<b>Доступ до фінансування</b>', collapsed: true, selectAllCheckbox: true, children: [
             {label: 'Частка респондентів, які звертались за зовнішнім фінансуванням, %', layer: layer__8},
             {label: 'Частка респондентів, які не звертались за зовнішнім фінансуванням через неможливість виконати умови, %', layer: layer__7},
             {label: 'Частка респондентів, які не звертались за зовнішнім фінансуванням через необізнаність з доступними програмами, %', layer: layer__6},
             {label: 'Топ-3 фактори, які могли б найбільше вплинути на рішення подати заявку на фінансування, % опитаних ММСП', layer: layer_3_5},]},
         {label: '<b>Інклюзивність</b>', collapsed: true, selectAllCheckbox: true, children: [
             {label: 'Частка респондентів, які стикалися з додатковими труднощами при отриманні підтримки для бізнесу, які могли бути пов\'язані з приналежністю за статтю або належністю до певної групи, %', layer: layer__4},]},
-            {label: '<img src="legend/__3.png?v=20261203a" /> Обласні центри', layer: layer___3},
-            {label: '<img src="legend/_2.png?v=20261203a" /> Територіальні громади', layer: layer__2},
-            {label: '<img src="legend/_1.png?v=20261203a" /> Усі регіони', layer: layer__1},
+            {label: '<img src="legend/__3.png?v=20261207a" /> Обласні центри', layer: layer___3},
+            {label: '<img src="legend/_2.png?v=20261207a" /> Територіальні громади', layer: layer__2},
+            {label: '<img src="legend/_1.png?v=20261207a" /> Усі регіони', layer: layer__1},
             {label: "OpenStreetMap", layer: layer_OpenStreetMap_0, radioGroup: 'bm' },]
         var lay = L.control.layers.tree(null, overlaysTree,{
             //namedToggle: true,
@@ -15768,7 +15753,7 @@
     
 <script>
 (function(){
-var CFG={"layer_2025_39": {"t": "desk", "f": "msme_cnt", "u": "одиниць", "div": null, "name": "Кількість ММСП (в т.ч. ФОП) станом на 2025 р.", "grp": "layer_2025_39"}, "layer_2025_38": {"t": "desk", "f": "msme_emp", "u": "осіб", "div": null, "name": "Кількість осіб, які офіційно працевлаштовані у ММСП станом на 2025 р., осіб", "grp": "layer_2025_38"}, "layer_2025_37": {"t": "desk", "f": "msme_salpc", "u": "грн на особу", "div": null, "name": "Обсяг реалізованої продукції (товарів та послуг) ММСП станом на 2025 р., грн/особу", "grp": "layer_2025_37"}, "layer_2025_36": {"t": "desk", "f": "unempl", "u": "осіб", "div": null, "name": "Кількість безробітних, зареєстрованих у ДСЗ, станом на 2025 р., осіб", "grp": "layer_2025_36"}, "layer_2025_35": {"t": "desk", "f": "own_revpc", "u": "грн на особу", "div": "populati_1", "name": "Власні доходи місцевих бюджетів (податкових і неподаткових) станом на 2025 р., грн/особу", "grp": "layer_2025_35"}, "layer_2025RDNA5_34": {"t": "desk", "f": "rdna_needs", "u": "млрд дол. США", "div": null, "name": "Загальні потреби станом на 2025 р., млрд дол. США (RDNA5)", "grp": "layer_2025RDNA5_34"}, "layer_20252024_33": {"t": "pct", "f": "inc_down", "name": "Частка опитаних ММСП, у яких скоротився дохід у 2025 р. порівняно з 2024 р., %", "grp": "layer_20252024_33"}, "layer__32": {"t": "pct", "f": "plan_cut", "name": "Частка опитаних ММСП, які планують скорочувати діяльність (за умови продовження війни), %", "grp": "layer__32"}, "layer_345_31": {"t": "group", "name": "Топ-3 фактори, які суттєво обмежують діяльність бізнесу, % ММСП, які оцінили фактор як критичний (оцінки 4-5)", "pre": "barr", "items": [["barr_1", "barr_1p"], ["barr_2", "barr_2p"], ["barr_3", "barr_3p"]], "max": 87.8, "pct": "частка ММСП, які оцінили фактор як критичний (4–5 балів за шкалою від 1 до 5)", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Фактор", "main": "головний фактор", "grp": "layer_345_31"}, "layer__30": {"t": "pct", "f": "vac_diff", "name": "Частка опитаних ММСП, які мають труднощі у закритті вакансій, %", "grp": "layer__30"}, "layer_3_29": {"t": "group", "name": "Топ-3 причини складнощів із закриттям вакансій, % ММСП, які мають труднощі", "pre": "vacwhy", "items": [["vacwhy_1", "vacwhy_1p"], ["vacwhy_2", "vacwhy_2p"], ["vacwhy_3", "vacwhy_3p"]], "max": 94.3, "pct": "частка ММСП, що мають труднощі із закриттям вакансій, які назвали цю причину", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Причина", "main": "головна причина", "grp": "layer_3_29"}, "layer_312_28": {"t": "group", "name": "Топ-3 проблеми з критичною інфраструктурою, які обмежували діяльність бізнесу протягом останніх 12 місяців, % ММСП, які мають проблеми", "pre": "infra", "items": [["infra_1", "infra_1p"], ["infra_2", "infra_2p"], ["infra_3", "infra_3p"]], "max": 86.8, "pct": "частка опитаних ММСП, які назвали цю проблему", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Проблема", "main": "головна проблема", "grp": "layer_312_28"}, "layer_12_26": {"t": "pct", "f": "sec_down", "name": "Частка опитаних ММСП, для яких простої через безпекові фактори (повітряні тривоги, обстріли, евакуацію) суттєво обмежували діяльність протягом останніх 12 місяці, %", "grp": "layer_12_26"}, "layer_12_25": {"t": "pct", "f": "pwr_down", "name": "Частка опитаних ММСП, для яких перебої з електропостачанням або іншими комунальними послугами суттєво обмежували діяльність протягом останніх 12 місяців, %", "grp": "layer_12_25"}, "layer__24": {"t": "pct", "f": "auto_nofin", "name": "Частка опитаних ММСП, які не можуть придбати джерела автономного живлення через нестачу фінансових можливостей, %", "grp": "layer__24"}, "layer__23": {"t": "pct", "f": "cust_lost", "name": "Частка опитаних ММСП, які втратили значну частину клієнтів через релокацію інших компаній або виїзд населення з громади, %", "grp": "layer__23"}, "layer_20262024_22": {"t": "pct", "f": "buy_lower", "name": "Частка опитаних ММСП, які повідомляють про скорочення купівельної спроможності своїх споживачів у 2026 р. в порівнянні з 2024 р., %", "grp": "layer_20262024_22"}, "layer__21": {"t": "pct", "f": "compt_try", "name": "Частка опитаних ММСП, які намагалися компенсувати втрачений попит, %", "grp": "layer__21"}, "layer_3_20": {"t": "group", "name": "Топ-3 найпоширеніші канали компенсації попиту, % ММСП, які втратили клієнтів", "pre": "compch", "items": [["compch_1", "compch_1p"], ["compch_2", "compch_2p"], ["compch_3", "compch_3p"]], "max": 60.6, "pct": "частка ММСП, що втратили клієнтів, які використовували цей канал", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Канал", "main": "головний канал", "grp": "layer_3_20"}, "layer__19": {"t": "pct", "f": "supp_long", "name": "Частка опитаних ММСП, у яких зросли строки постачання сировини та товарів від підрядників за останні два роки, %", "grp": "layer__19"}, "layer_3_18": {"t": "group", "name": "Топ-3 джерела інформування про наявні програми підтримки, % ММСП, що чули хоча б про одну програму", "pre": "infsrc", "items": [["infsrc_1", "infsrc_1p"], ["infsrc_2", "infsrc_2p"], ["infsrc_3", "infsrc_3p"]], "max": 67.8, "pct": "частка ММСП, що чули хоча б про одну програму підтримки, які дізналися про неї з цього джерела", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Джерело", "main": "головне джерело", "grp": "layer_3_18"}, "layer__17": {"t": "pct", "f": "prog_appl", "name": "Частка опитаних ММСП, які мали досвід подачі заявки на програму підтримки, %", "grp": "layer__17"}, "layer_33_16": {"t": "group", "name": "Топ-3 джерела фінансової підтримки, що надавалась протягом останніх 3-х років, % опитаних ММСП", "pre": "suppsrc", "items": [["suppsrc_1", "suppsrc_1p"], ["suppsrc_2", "suppsrc_2p"], ["suppsrc_3", "suppsrc_3p"]], "max": 28.5, "pct": "частка опитаних ММСП, які отримували підтримку з цього джерела протягом останніх 3 років", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Джерело", "main": "головне джерело", "grp": "layer_33_16"}, "layer__15": {"t": "pct", "f": "prog_fit", "name": "Частка опитаних ММСП, які повідомляють про відповідність доступних їм програм підтримки фактичним потребам їхнього бізнесу, %", "grp": "layer__15"}, "layer_3_14": {"t": "group", "name": "Топ-3 найбільш корисних типів підтримки з боку держави або донорів, % опитаних ММСП", "pre": "needsup", "items": [["needsupp_1", "needsup_1p"], ["needsup_2", "needsup_2p"], ["needsup_3", "needsup_3p"]], "max": 57.6, "pct": "частка опитаних ММСП, які назвали цей тип підтримки серед найкорисніших", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Тип підтримки", "main": "головний тип підтримки", "grp": "layer_3_14"}, "layer__12": {"t": "pct", "f": "one_win", "name": "Частка респондентів, які повідомляють про обізнаність з наявністю в ОМС/ВА особи або підрозділу, який консультує підприємців щодо програм підтримки, %", "grp": "layer__12"}, "layer__11": {"t": "pct", "f": "dec_aware", "name": "Частка респондентів, які обізнані з можливостями бізнесу взаємодіяти з органами влади та впливати на рішення щодо політик, регулювання і послуг, які стосуються бізнесу, %", "grp": "layer__11"}, "layer_3_10": {"t": "group", "name": "Топ-3 найбільш згадувані респондентами механізми впливу на формування політик, % ММСП, що обізнані з можливостями бізнесу взаємодіяти з органами влади", "pre": "decmech", "items": [["decmech_1", "decmech_1p"], ["decmech_2", "decmech_2p"], ["decmech_3", "decmech_3p"]], "max": 59.4, "pct": "частка ММСП, хоча б трохи обізнаних з можливостями впливу, які назвали цей механізм", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Механізм", "main": "головний механізм", "grp": "layer_3_10"}, "layer__9": {"t": "pct", "f": "bso_cont", "name": "Частка респондентів, які мали досвід звернення до організацій підтримки бізнесу, %", "grp": "layer__9"}, "layer__8": {"t": "pct", "f": "fin_appl", "name": "Частка респондентів, які звертались за зовнішнім фінансуванням, %", "grp": "layer__8"}, "layer__7": {"t": "pct", "f": "fin_cond", "name": "Частка респондентів, які не звертались за зовнішнім фінансуванням через неможливість виконати умови, %", "grp": "layer__7"}, "layer__6": {"t": "pct", "f": "fin_unaw", "name": "Частка респондентів, які не звертались за зовнішнім фінансуванням через необізнаність з доступними програмами, %", "grp": "layer__6"}, "layer_3_5": {"t": "group", "name": "Топ-3 фактори, які могли б найбільше вплинути на рішення подати заявку на фінансування, % опитаних ММСП", "pre": "finfact", "items": [["finfact_1", "finfact_1p"], ["finfact_2", "finfact_2p"], ["finfact_3", "finfact_3p"]], "max": 58.5, "pct": "частка опитаних ММСП, які назвали цей фактор", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Фактор", "main": "головний фактор", "grp": "layer_3_5"}, "layer__4": {"t": "pct", "f": "incl_bar", "name": "Частка респондентів, які стикалися з додатковими труднощами при отриманні підтримки для бізнесу, які могли бути пов'язані з приналежністю за статтю або належністю до певної групи, %", "grp": "layer__4"}}, LEG={"layer_2025_39": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/2025_39_10тис0.png?v=20261203a\" /></td><td>< 10 тис.</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_39_10тис20тис1.png?v=20261203a\" /></td><td>10 тис. - 20 тис.</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_39_30тис40тис2.png?v=20261203a\" /></td><td>30 тис. - 40 тис.</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_39_40тис3.png?v=20261203a\" /></td><td>40 тис. ></td></tr></table>", "layer_2025_38": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/2025_38_1000000.png?v=20261203a\" /></td><td>< 100 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_38_1000002000001.png?v=20261203a\" /></td><td>100 000 - 200 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_38_2000003000002.png?v=20261203a\" /></td><td>200 000 - 300 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_38_3000003.png?v=20261203a\" /></td><td>300 000 ></td></tr></table>", "layer_2025_37": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/2025_37_1000000.png?v=20261203a\" /></td><td>< 100 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_37_1000002000001.png?v=20261203a\" /></td><td>100 000 - 200 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_37_2000003000002.png?v=20261203a\" /></td><td>200 000 - 300 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_37_3000003.png?v=20261203a\" /></td><td>300 000 ></td></tr></table>", "layer_2025_36": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/2025_36_100000.png?v=20261203a\" /></td><td>< 10 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_36_10000200001.png?v=20261203a\" /></td><td>10 000 - 20 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_36_20000300002.png?v=20261203a\" /></td><td>20 000 - 30 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_36_300003.png?v=20261203a\" /></td><td>30 000 ></td></tr></table>", "layer_2025_35": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/2025_35_50000.png?v=20261203a\" /></td><td>< 5 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_35_5000100001.png?v=20261203a\" /></td><td>5 000 - 10 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_35_10000150002.png?v=20261203a\" /></td><td>10 000 - 15 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_35_150003.png?v=20261203a\" /></td><td>15 000 ></td></tr></table>", "layer_2025RDNA5_34": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/2025RDNA5_34_200.png?v=20261203a\" /></td><td>< 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025RDNA5_34_20401.png?v=20261203a\" /></td><td>20 - 40</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025RDNA5_34_60802.png?v=20261203a\" /></td><td>60 - 80</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025RDNA5_34_1003.png?v=20261203a\" /></td><td>100 ></td></tr></table>", "layer_20252024_33": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/20252024_33_300.png?v=20261203a\" /></td><td>< 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/20252024_33_30401.png?v=20261203a\" /></td><td>30 - 40</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/20252024_33_40502.png?v=20261203a\" /></td><td>40 - 50</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/20252024_33_50603.png?v=20261203a\" /></td><td>50 - 60</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/20252024_33_604.png?v=20261203a\" /></td><td>60 ></td></tr></table>", "layer__32": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_32_50.png?v=20261203a\" /></td><td>< 5</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_32_5101.png?v=20261203a\" /></td><td>5 - 10</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_32_10152.png?v=20261203a\" /></td><td>10 - 15</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_32_153.png?v=20261203a\" /></td><td>15 ></td></tr></table>", "layer_345_31": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/345_31_Зростанняціннасировинутаматеріали0.png?v=20261203a\" /></td><td>Зростання цін на сировину та матеріали</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/345_31_Небезпечніумовироботизагрозажиттю1.png?v=20261203a\" /></td><td>Небезпечні умови роботи, загроза життю</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/345_31_Скороченняпопитуабокупівельноїспроможностіклі2.png?v=20261203a\" /></td><td>Скорочення попиту або купівельної спроможності клієнтів</td></tr></table>", "layer__30": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_30_200.png?v=20261203a\" /></td><td>< 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_30_20251.png?v=20261203a\" /></td><td>20 - 25</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_30_25302.png?v=20261203a\" /></td><td>25 - 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_30_30353.png?v=20261203a\" /></td><td>30 - 35</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_30_354.png?v=20261203a\" /></td><td>35 ></td></tr></table>", "layer_3_29": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/3_29_Мобілізаціяпрацівників0.png?v=20261203a\" /></td><td>Мобілізація працівників</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/3_29_Підвищенібезпековіризикидляпрацівників1.png?v=20261203a\" /></td><td>Підвищені безпекові ризики для працівників</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/3_29_Складнощізбронюваннямпрацівників2.png?v=20261203a\" /></td><td>Складнощі з бронюванням працівників</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/3_29_Фізичнавідсутністьпрацездатногонаселеннявгромадівиїздевакуація3.png?v=20261203a\" /></td><td>Фізична відсутність працездатного населення в громаді (виїзд, евакуація)</td></tr></table>", "layer_312_28": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/312_28_Перебоїабовідключенняелектропостачання0.png?v=20261203a\" /></td><td>Перебої або відключення електропостачання</td></tr></table>", "layer_12_26": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/12_26_500.png?v=20261203a\" /></td><td>< 50</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/12_26_50551.png?v=20261203a\" /></td><td>50 - 55</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/12_26_55602.png?v=20261203a\" /></td><td>55 - 60</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/12_26_60653.png?v=20261203a\" /></td><td>60 - 65</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/12_26_654.png?v=20261203a\" /></td><td>65 ></td></tr></table>", "layer_12_25": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/12_25_550.png?v=20261203a\" /></td><td>< 55</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/12_25_55601.png?v=20261203a\" /></td><td>55 - 60</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/12_25_602.png?v=20261203a\" /></td><td>60 ></td></tr></table>", "layer__24": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_24_150.png?v=20261203a\" /></td><td>< 15</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_24_15201.png?v=20261203a\" /></td><td>15 - 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_24_202.png?v=20261203a\" /></td><td>20 ></td></tr></table>", "layer__23": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_23_200.png?v=20261203a\" /></td><td>< 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_23_20301.png?v=20261203a\" /></td><td>20 - 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_23_30402.png?v=20261203a\" /></td><td>30 - 40</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_23_403.png?v=20261203a\" /></td><td>40 ></td></tr></table>", "layer_20262024_22": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/20262024_22_600.png?v=20261203a\" /></td><td>< 60</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/20262024_22_60651.png?v=20261203a\" /></td><td>60 - 65</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/20262024_22_65702.png?v=20261203a\" /></td><td>65 - 70</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/20262024_22_70753.png?v=20261203a\" /></td><td>70 - 75</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/20262024_22_754.png?v=20261203a\" /></td><td>75 ></td></tr></table>", "layer__21": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_21_600.png?v=20261203a\" /></td><td>< 60</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_21_60701.png?v=20261203a\" /></td><td>60 - 70</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_21_702.png?v=20261203a\" /></td><td>70 ></td></tr></table>", "layer_3_20": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/3_20_ПошукклієнтіввіншихобластяхУкраїни0.png?v=20261203a\" /></td><td>Пошук клієнтів в інших областях України</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/3_20_Продажчерезонлайнканалиімаркетплейси1.png?v=20261203a\" /></td><td>Продаж через онлайн-канали і маркетплейси</td></tr></table>", "layer__19": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_19_400.png?v=20261203a\" /></td><td>< 40</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_19_40501.png?v=20261203a\" /></td><td>40 - 50</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_19_502.png?v=20261203a\" /></td><td>50 ></td></tr></table>", "layer_3_18": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/3_18_Ізсоцмережтамесенджерів0.png?v=20261203a\" /></td><td>Із соцмереж та месенджерів</td></tr></table>", "layer__17": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_17_100.png?v=20261203a\" /></td><td>< 10</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_17_10201.png?v=20261203a\" /></td><td>10 - 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_17_20302.png?v=20261203a\" /></td><td>20 - 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_17_303.png?v=20261203a\" /></td><td>30 ></td></tr></table>", "layer_33_16": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/33_16_Банкизапрограмамипільговогокредитування0.png?v=20261203a\" /></td><td>Банки за програмами пільгового кредитування</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/33_16_Державанаціональнігрантовіабокредитніпрограми1.png?v=20261203a\" /></td><td>Держава – національні грантові або кредитні програми</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/33_16_Міжнароднідонорськіпрограмиіпроєктитехнічноїдопомоги2.png?v=20261203a\" /></td><td>Міжнародні донорські програми і проєкти технічної допомоги</td></tr></table>", "layer__15": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_15_300.png?v=20261203a\" /></td><td>< 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_15_30401.png?v=20261203a\" /></td><td>30 - 40</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_15_402.png?v=20261203a\" /></td><td>40 ></td></tr></table>", "layer_3_14": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/3_14_Гранти0.png?v=20261203a\" /></td><td>Гранти</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/3_14_Інформаціяпронаявніпрограмипідтримки1.png?v=20261203a\" /></td><td>Інформація про наявні програми підтримки</td></tr></table>", "layer__12": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_12_200.png?v=20261203a\" /></td><td>< 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_12_20301.png?v=20261203a\" /></td><td>20 - 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_12_30402.png?v=20261203a\" /></td><td>30 - 40</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_12_403.png?v=20261203a\" /></td><td>40 ></td></tr></table>", "layer__11": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_11_300.png?v=20261203a\" /></td><td>< 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_11_30351.png?v=20261203a\" /></td><td>30 - 35</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_11_352.png?v=20261203a\" /></td><td>35 ></td></tr></table>", "layer_3_10": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/3_10_Бізнесрадиабодорадчіорганизаучастіпредставниківбізнесу0.png?v=20261203a\" /></td><td>Бізнес-ради або дорадчі органи за участі представників бізнесу</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/3_10_Зустрічіабофорумидлядіалогуміжбізнесасоціаціямитаорганамивлади1.png?v=20261203a\" /></td><td>Зустрічі або форуми для діалогу між бізнес-асоціаціями та органами влади</td></tr></table>", "layer__9": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_9_50.png?v=20261203a\" /></td><td>< 5</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_9_5101.png?v=20261203a\" /></td><td>5 - 10</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_9_102.png?v=20261203a\" /></td><td>10 ></td></tr></table>", "layer__8": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_8_300.png?v=20261203a\" /></td><td>< 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_8_30401.png?v=20261203a\" /></td><td>30 - 40</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_8_40502.png?v=20261203a\" /></td><td>40 - 50</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_8_503.png?v=20261203a\" /></td><td>50 ></td></tr></table>", "layer__7": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_7_50.png?v=20261203a\" /></td><td>< 5</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_7_5101.png?v=20261203a\" /></td><td>5 - 10</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_7_10152.png?v=20261203a\" /></td><td>10 - 15</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_7_15203.png?v=20261203a\" /></td><td>15 - 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_7_204.png?v=20261203a\" /></td><td>20 ></td></tr></table>", "layer__6": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_6_100.png?v=20261203a\" /></td><td>< 10</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_6_10201.png?v=20261203a\" /></td><td>10 - 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_6_20302.png?v=20261203a\" /></td><td>20 - 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_6_303.png?v=20261203a\" /></td><td>30 ></td></tr></table>", "layer_3_5": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/3_5_Нижчавідсотковаставка0.png?v=20261203a\" /></td><td>Нижча відсоткова ставка</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/3_5_Простішапроцедураподаннядокументів1.png?v=20261203a\" /></td><td>Простіша процедура подання документів</td></tr></table>", "layer__4": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_4_50.png?v=20261203a\" /></td><td> 5</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_4_5101.png?v=20261203a\" /></td><td>5 - 10</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_4_102.png?v=20261203a\" /></td><td>10 ></td></tr></table>"}, N={"Дніпропетровська": 207, "Одеська": 126, "Харківська": 127, "Запорізька": 74, "Донецька": 44, "Херсонська": 38, "Миколаївська": 76, "Сумська": 51, "Чернігівська": 55}, IDS={"roads": "layer__40", "rail": "layer__41", "occ": "layer__45", "diia": "layer__13", "parks": "layer__44", "border": "layer__42", "hrom": "layer__2", "all": "layer__1", "stations": "layer__43", "centres": "layer___3"}, DIAG={"layer_2025_37": {"k": "bar", "f": "msme_prcos", "col": "#ebff41", "pen": "#5f5f5f", "lab": "Обсяг реалізованої продукції ММСП"}, "layer_2025_35": {"k": "bar", "f": "own_revpc", "col": "#ebff41", "pen": "#000000", "lab": "Власні доходи місцевих бюджетів, усього"}, "layer_12_27": {"k": "circle", "f": "alert_h", "col": "#ebff41", "pen": "#000000", "lab": "Години повітряної тривоги за останні 12 місяців"}}, EXTRA={"layer_12_27": {"name": "Кількість годин повітряної тривоги за останні 12 місяців"}}, NUMLAYER="layer_2025_39";
+var CFG={"layer_2025_39": {"t": "desk", "f": "msme_cnt", "u": "одиниць", "div": null, "name": "Кількість ММСП (в т.ч. ФОП) станом на 2025 р.", "grp": "layer_2025_39"}, "layer_2025_38": {"t": "desk", "f": "msme_emp", "u": "осіб", "div": null, "name": "Кількість осіб, які офіційно працевлаштовані у ММСП станом на 2025 р., осіб", "grp": "layer_2025_38"}, "layer_2025_37": {"t": "desk", "f": "msme_salpc", "u": "грн на особу", "div": null, "name": "Обсяг реалізованої продукції (товарів та послуг) ММСП станом на 2025 р., грн/особу", "grp": "layer_2025_37"}, "layer_2025_36": {"t": "desk", "f": "unempl", "u": "осіб", "div": null, "name": "Кількість безробітних, зареєстрованих у ДСЗ, станом на 2025 р., осіб", "grp": "layer_2025_36"}, "layer_2025_35": {"t": "desk", "f": "own_revpc", "u": "грн на особу", "div": "populati_1", "name": "Власні доходи місцевих бюджетів (податкових і неподаткових) станом на 2025 р., грн/особу", "grp": "layer_2025_35"}, "layer_2025RDNA5_34": {"t": "desk", "f": "rdna_needs", "u": "млрд дол. США", "div": null, "name": "Загальні потреби станом на 2025 р., млрд дол. США (RDNA5)", "grp": "layer_2025RDNA5_34"}, "layer_20252024_33": {"t": "pct", "f": "inc_down", "name": "Частка опитаних ММСП, у яких скоротився дохід у 2025 р. порівняно з 2024 р., %", "grp": "layer_20252024_33"}, "layer__32": {"t": "pct", "f": "plan_cut", "name": "Частка опитаних ММСП, які планують скорочувати діяльність (за умови продовження війни), %", "grp": "layer__32"}, "layer_345_31": {"t": "group", "name": "Топ-3 фактори, які суттєво обмежують діяльність бізнесу, % ММСП, які оцінили фактор як критичний (оцінки 4-5)", "pre": "barr", "items": [["barr_1", "barr_1p"], ["barr_2", "barr_2p"], ["barr_3", "barr_3p"]], "max": 87.5, "pct": "частка ММСП, які оцінили фактор як критичний (4–5 балів за шкалою від 1 до 5)", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Фактор", "main": "головний фактор", "grp": "layer_345_31"}, "layer__30": {"t": "pct", "f": "vac_diff", "name": "Частка опитаних ММСП, які мають труднощі у закритті вакансій, %", "grp": "layer__30"}, "layer_3_29": {"t": "group", "name": "Топ-3 причини складнощів із закриттям вакансій, % ММСП, які мають труднощі", "pre": "vacwhy", "items": [["vacwhy_1", "vacwhy_1p"], ["vacwhy_2", "vacwhy_2p"], ["vacwhy_3", "vacwhy_3p"]], "max": 93.4, "pct": "частка ММСП, що мають труднощі із закриттям вакансій, які назвали цю причину", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Причина", "main": "головна причина", "grp": "layer_3_29"}, "layer_312_28": {"t": "group", "name": "Топ-3 проблеми з критичною інфраструктурою, які обмежували діяльність бізнесу протягом останніх 12 місяців, % ММСП, які мають проблеми", "pre": "infra", "items": [["infra_1", "infra_1p"], ["infra_2", "infra_2p"], ["infra_3", "infra_3p"]], "max": 85.2, "pct": "частка опитаних ММСП, які назвали цю проблему", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Проблема", "main": "головна проблема", "grp": "layer_312_28"}, "layer_12_26": {"t": "pct", "f": "sec_down", "name": "Частка опитаних ММСП, для яких простої через безпекові фактори (повітряні тривоги, обстріли, евакуацію) суттєво обмежували діяльність протягом останніх 12 місяці, %", "grp": "layer_12_26"}, "layer_12_25": {"t": "pct", "f": "pwr_down", "name": "Частка опитаних ММСП, для яких перебої з електропостачанням або іншими комунальними послугами суттєво обмежували діяльність протягом останніх 12 місяців, %", "grp": "layer_12_25"}, "layer__24": {"t": "pct", "f": "auto_nofin", "name": "Частка опитаних ММСП, які не можуть придбати джерела автономного живлення через нестачу фінансових можливостей, %", "grp": "layer__24"}, "layer__23": {"t": "pct", "f": "cust_lost", "name": "Частка опитаних ММСП, які втратили значну частину клієнтів через релокацію інших компаній або виїзд населення з громади, %", "grp": "layer__23"}, "layer_20262024_22": {"t": "pct", "f": "buy_lower", "name": "Частка опитаних ММСП, які повідомляють про скорочення купівельної спроможності своїх споживачів у 2026 р. в порівнянні з 2024 р., %", "grp": "layer_20262024_22"}, "layer__21": {"t": "pct", "f": "compt_try", "name": "Частка опитаних ММСП, які намагалися компенсувати втрачений попит, %", "grp": "layer__21"}, "layer_3_20": {"t": "group", "name": "Топ-3 найпоширеніші канали компенсації попиту, % ММСП, які втратили клієнтів", "pre": "compch", "items": [["compch_1", "compch_1p"], ["compch_2", "compch_2p"], ["compch_3", "compch_3p"]], "max": 59.8, "pct": "частка ММСП, що втратили клієнтів, які використовували цей канал", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Канал", "main": "головний канал", "grp": "layer_3_20"}, "layer__19": {"t": "pct", "f": "supp_long", "name": "Частка опитаних ММСП, у яких зросли строки постачання сировини та товарів від підрядників за останні два роки, %", "grp": "layer__19"}, "layer_3_18": {"t": "group", "name": "Топ-3 джерела інформування про наявні програми підтримки, % ММСП, що чули хоча б про одну програму", "pre": "infsrc", "items": [["infsrc_1", "infsrc_1p"], ["infsrc_2", "infsrc_2p"], ["infsrc_3", "infsrc_3p"]], "max": 65.6, "pct": "частка ММСП, що чули хоча б про одну програму підтримки, які дізналися про неї з цього джерела", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Джерело", "main": "головне джерело", "grp": "layer_3_18"}, "layer__17": {"t": "pct", "f": "prog_appl", "name": "Частка опитаних ММСП, які мали досвід подачі заявки на програму підтримки, %", "grp": "layer__17"}, "layer_33_16": {"t": "group", "name": "Топ-3 джерела фінансової підтримки, що надавалась протягом останніх 3-х років, % опитаних ММСП", "pre": "suppsrc", "items": [["suppsrc_1", "suppsrc_1p"], ["suppsrc_2", "suppsrc_2p"], ["suppsrc_3", "suppsrc_3p"]], "max": 26.8, "pct": "частка опитаних ММСП, які отримували підтримку з цього джерела протягом останніх 3 років", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Джерело", "main": "головне джерело", "grp": "layer_33_16"}, "layer__15": {"t": "pct", "f": "prog_fit", "name": "Частка опитаних ММСП, які повідомляють про відповідність доступних їм програм підтримки фактичним потребам їхнього бізнесу, %", "grp": "layer__15"}, "layer_3_14": {"t": "group", "name": "Топ-3 найбільш корисних типів підтримки з боку держави або донорів, % опитаних ММСП", "pre": "needsup", "items": [["needsupp_1", "needsup_1p"], ["needsup_2", "needsup_2p"], ["needsup_3", "needsup_3p"]], "max": 56.8, "pct": "частка опитаних ММСП, які назвали цей тип підтримки серед найкорисніших", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Тип підтримки", "main": "головний тип підтримки", "grp": "layer_3_14"}, "layer__12": {"t": "pct", "f": "one_win", "name": "Частка респондентів, які повідомляють про обізнаність з наявністю в ОМС/ВА особи або підрозділу, який консультує підприємців щодо програм підтримки, %", "grp": "layer__12"}, "layer__11": {"t": "pct", "f": "dec_aware", "name": "Частка респондентів, які обізнані з можливостями бізнесу взаємодіяти з органами влади та впливати на рішення щодо політик, регулювання і послуг, які стосуються бізнесу, %", "grp": "layer__11"}, "layer_3_10": {"t": "group", "name": "Топ-3 найбільш згадувані респондентами механізми впливу на формування політик, % ММСП, що обізнані з можливостями бізнесу взаємодіяти з органами влади", "pre": "decmech", "items": [["decmech_1", "decmech_1p"], ["decmech_2", "decmech_2p"], ["decmech_3", "decmech_3p"]], "max": 58.8, "pct": "частка ММСП, хоча б трохи обізнаних з можливостями впливу, які назвали цей механізм", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Механізм", "main": "головний механізм", "grp": "layer_3_10"}, "layer__9": {"t": "pct", "f": "bso_cont", "name": "Частка респондентів, які мали досвід звернення до організацій підтримки бізнесу, %", "grp": "layer__9"}, "layer__8": {"t": "pct", "f": "fin_appl", "name": "Частка респондентів, які звертались за зовнішнім фінансуванням, %", "grp": "layer__8"}, "layer__7": {"t": "pct", "f": "fin_cond", "name": "Частка респондентів, які не звертались за зовнішнім фінансуванням через неможливість виконати умови, %", "grp": "layer__7"}, "layer__6": {"t": "pct", "f": "fin_unaw", "name": "Частка респондентів, які не звертались за зовнішнім фінансуванням через необізнаність з доступними програмами, %", "grp": "layer__6"}, "layer_3_5": {"t": "group", "name": "Топ-3 фактори, які могли б найбільше вплинути на рішення подати заявку на фінансування, % опитаних ММСП", "pre": "finfact", "items": [["finfact_1", "finfact_1p"], ["finfact_2", "finfact_2p"], ["finfact_3", "finfact_3p"]], "max": 57.2, "pct": "частка опитаних ММСП, які назвали цей фактор", "rc": ["rgb(255,255,255)", "rgb(244,184,255)", "rgb(131,0,156)"], "noun": "Фактор", "main": "головний фактор", "grp": "layer_3_5"}, "layer__4": {"t": "pct", "f": "incl_bar", "name": "Частка респондентів, які стикалися з додатковими труднощами при отриманні підтримки для бізнесу, які могли бути пов'язані з приналежністю за статтю або належністю до певної групи, %", "grp": "layer__4"}}, LEG={"layer_2025_39": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/2025_39_10тис0.png?v=20261207a\" /></td><td>< 10 тис.</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_39_10тис20тис1.png?v=20261207a\" /></td><td>10 тис. - 20 тис.</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_39_30тис40тис2.png?v=20261207a\" /></td><td>30 тис. - 40 тис.</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_39_40тис3.png?v=20261207a\" /></td><td>40 тис. ></td></tr></table>", "layer_2025_38": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/2025_38_1000000.png?v=20261207a\" /></td><td>< 100 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_38_1000002000001.png?v=20261207a\" /></td><td>100 000 - 200 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_38_2000003000002.png?v=20261207a\" /></td><td>200 000 - 300 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_38_3000003.png?v=20261207a\" /></td><td>300 000 ></td></tr></table>", "layer_2025_37": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/2025_37_1000000.png?v=20261207a\" /></td><td>< 100 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_37_1000002000001.png?v=20261207a\" /></td><td>100 000 - 200 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_37_2000003000002.png?v=20261207a\" /></td><td>200 000 - 300 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_37_3000003.png?v=20261207a\" /></td><td>300 000 ></td></tr></table>", "layer_2025_36": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/2025_36_100000.png?v=20261207a\" /></td><td>< 10 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_36_10000200001.png?v=20261207a\" /></td><td>10 000 - 20 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_36_20000300002.png?v=20261207a\" /></td><td>20 000 - 30 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_36_300003.png?v=20261207a\" /></td><td>30 000 ></td></tr></table>", "layer_2025_35": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/2025_35_50000.png?v=20261207a\" /></td><td>< 5 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_35_5000100001.png?v=20261207a\" /></td><td>5 000 - 10 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_35_10000150002.png?v=20261207a\" /></td><td>10 000 - 15 000</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025_35_150003.png?v=20261207a\" /></td><td>15 000 ></td></tr></table>", "layer_2025RDNA5_34": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/2025RDNA5_34_200.png?v=20261207a\" /></td><td>< 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025RDNA5_34_20401.png?v=20261207a\" /></td><td>20 - 40</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025RDNA5_34_60802.png?v=20261207a\" /></td><td>60 - 80</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/2025RDNA5_34_1003.png?v=20261207a\" /></td><td>100 ></td></tr></table>", "layer_20252024_33": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/20252024_33_300.png?v=20261207a\" /></td><td>< 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/20252024_33_30401.png?v=20261207a\" /></td><td>30 - 40</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/20252024_33_40502.png?v=20261207a\" /></td><td>40 - 50</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/20252024_33_50603.png?v=20261207a\" /></td><td>50 - 60</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/20252024_33_604.png?v=20261207a\" /></td><td>60 ></td></tr></table>", "layer__32": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_32_100.png?v=20261207a\" /></td><td>< 10</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_32_10201.png?v=20261207a\" /></td><td>10 - 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_32_202.png?v=20261207a\" /></td><td>20 ></td></tr></table>", "layer_345_31": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/345_31_Зростанняціннасировинутаматеріали0.png?v=20261207a\" /></td><td>Зростання цін на сировину та матеріали</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/345_31_Небезпечніумовироботизагрозажиттю1.png?v=20261207a\" /></td><td>Небезпечні умови роботи, загроза життю</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/345_31_Скороченняпопитуабокупівельноїспроможностіклі2.png?v=20261207a\" /></td><td>Скорочення попиту або купівельної спроможності клієнтів</td></tr></table>", "layer__30": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_30_250.png?v=20261207a\" /></td><td>< 25</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_30_25301.png?v=20261207a\" /></td><td>25 - 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_30_30352.png?v=20261207a\" /></td><td>30 - 35</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_30_353.png?v=20261207a\" /></td><td>35 ></td></tr></table>", "layer_3_29": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/3_29_Мобілізаціяпрацівників0.png?v=20261207a\" /></td><td>Мобілізація працівників</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/3_29_Підвищенібезпековіризикидляпрацівників1.png?v=20261207a\" /></td><td>Підвищені безпекові ризики для працівників</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/3_29_Складнощізбронюваннямпрацівників2.png?v=20261207a\" /></td><td>Складнощі з бронюванням працівників</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/3_29_Фізичнавідсутністьпрацездатногонаселеннявгромадівиїздевакуація3.png?v=20261207a\" /></td><td>Фізична відсутність працездатного населення в громаді (виїзд, евакуація)</td></tr></table>", "layer_312_28": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/312_28_Перебоїабовідключенняелектропостачання0.png?v=20261207a\" /></td><td>Перебої або відключення електропостачання</td></tr></table>", "layer_12_26": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/12_26_500.png?v=20261207a\" /></td><td>< 50</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/12_26_50551.png?v=20261207a\" /></td><td>50 - 55</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/12_26_55602.png?v=20261207a\" /></td><td>55 - 60</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/12_26_603.png?v=20261207a\" /></td><td>60 ></td></tr></table>", "layer_12_25": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/12_25_550.png?v=20261207a\" /></td><td>< 55</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/12_25_55601.png?v=20261207a\" /></td><td>55 - 60</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/12_25_60652.png?v=20261207a\" /></td><td>60 - 65</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/12_25_653.png?v=20261207a\" /></td><td>65 ></td></tr></table>", "layer__24": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_24_150.png?v=20261207a\" /></td><td>< 15</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_24_15201.png?v=20261207a\" /></td><td>15 - 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_24_202.png?v=20261207a\" /></td><td>20 ></td></tr></table>", "layer__23": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_23_200.png?v=20261207a\" /></td><td>< 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_23_20301.png?v=20261207a\" /></td><td>20 - 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_23_30402.png?v=20261207a\" /></td><td>30 - 40</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_23_403.png?v=20261207a\" /></td><td>40 ></td></tr></table>", "layer_20262024_22": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/20262024_22_600.png?v=20261207a\" /></td><td>< 60</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/20262024_22_60701.png?v=20261207a\" /></td><td>60 - 70</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/20262024_22_70802.png?v=20261207a\" /></td><td>70 - 80</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/20262024_22_803.png?v=20261207a\" /></td><td>80 ></td></tr></table>", "layer__21": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_21_600.png?v=20261207a\" /></td><td>< 60</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_21_60701.png?v=20261207a\" /></td><td>60 - 70</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_21_702.png?v=20261207a\" /></td><td>70 ></td></tr></table>", "layer_3_20": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/3_20_ПошукклієнтіввіншихобластяхУкраїни0.png?v=20261207a\" /></td><td>Пошук клієнтів в інших областях України</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/3_20_Продажчерезонлайнканалиімаркетплейси1.png?v=20261207a\" /></td><td>Продаж через онлайн-канали і маркетплейси</td></tr></table>", "layer__19": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_19_400.png?v=20261207a\" /></td><td>< 40</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_19_40501.png?v=20261207a\" /></td><td>40 - 50</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_19_502.png?v=20261207a\" /></td><td>50 ></td></tr></table>", "layer_3_18": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/3_18_Ізсоцмережтамесенджерів0.png?v=20261207a\" /></td><td>Із соцмереж та месенджерів</td></tr></table>", "layer__17": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_17_100.png?v=20261207a\" /></td><td>< 10</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_17_10201.png?v=20261207a\" /></td><td>10 - 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_17_20302.png?v=20261207a\" /></td><td>20 - 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_17_303.png?v=20261207a\" /></td><td>30 ></td></tr></table>", "layer_33_16": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/33_16_Банкизапрограмамипільговогокредитування0.png?v=20261207a\" /></td><td>Банки за програмами пільгового кредитування</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/33_16_Державанаціональнігрантовіабокредитніпрограми1.png?v=20261207a\" /></td><td>Держава – національні грантові або кредитні програми</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/33_16_Міжнароднідонорськіпрограмиіпроєктитехнічноїдопомоги2.png?v=20261207a\" /></td><td>Міжнародні донорські програми і проєкти технічної допомоги</td></tr></table>", "layer__15": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_15_300.png?v=20261207a\" /></td><td>< 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_15_30351.png?v=20261207a\" /></td><td>30 - 35</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_15_35402.png?v=20261207a\" /></td><td>35 - 40</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_15_403.png?v=20261207a\" /></td><td>40 ></td></tr></table>", "layer_3_14": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/3_14_Гранти0.png?v=20261207a\" /></td><td>Гранти</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/3_14_Інформаціяпронаявніпрограмипідтримки1.png?v=20261207a\" /></td><td>Інформація про наявні програми підтримки</td></tr></table>", "layer__12": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_12_200.png?v=20261207a\" /></td><td>< 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_12_20301.png?v=20261207a\" /></td><td>20 - 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_12_30402.png?v=20261207a\" /></td><td>30 - 40</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_12_403.png?v=20261207a\" /></td><td>40 ></td></tr></table>", "layer__11": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_11_250.png?v=20261207a\" /></td><td>< 25</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_11_25301.png?v=20261207a\" /></td><td>25 - 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_11_30352.png?v=20261207a\" /></td><td>30 - 35</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_11_353.png?v=20261207a\" /></td><td>35 ></td></tr></table>", "layer_3_10": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/3_10_Зустрічіабофорумидлядіалогуміжбізнесасоціаціямитаорганамивлади0.png?v=20261207a\" /></td><td>Зустрічі або форуми для діалогу між бізнес-асоціаціями та органами влади</td></tr></table>", "layer__9": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_9_50.png?v=20261207a\" /></td><td>< 5</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_9_5101.png?v=20261207a\" /></td><td>5 - 10</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_9_102.png?v=20261207a\" /></td><td>10 ></td></tr></table>", "layer__8": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_8_200.png?v=20261207a\" /></td><td>< 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_8_20251.png?v=20261207a\" /></td><td>20 - 25</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_8_25302.png?v=20261207a\" /></td><td>25 - 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_8_30353.png?v=20261207a\" /></td><td>30 - 35</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_8_354.png?v=20261207a\" /></td><td>35 ></td></tr></table>", "layer__7": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_7_50.png?v=20261207a\" /></td><td>< 5</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_7_5101.png?v=20261207a\" /></td><td>5 - 10</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_7_10152.png?v=20261207a\" /></td><td>10 - 15</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_7_15203.png?v=20261207a\" /></td><td>15 - 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_7_204.png?v=20261207a\" /></td><td>20 ></td></tr></table>", "layer__6": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_6_100.png?v=20261207a\" /></td><td>< 10</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_6_10201.png?v=20261207a\" /></td><td>10 - 20</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_6_20302.png?v=20261207a\" /></td><td>20 - 30</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_6_303.png?v=20261207a\" /></td><td>30 ></td></tr></table>", "layer_3_5": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/3_5_Нижчавідсотковаставка0.png?v=20261207a\" /></td><td>Нижча відсоткова ставка</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/3_5_Простішапроцедураподаннядокументів1.png?v=20261207a\" /></td><td>Простіша процедура подання документів</td></tr></table>", "layer__4": "<table><tr><td style=\"text-align: center;\"><img src=\"legend/_4_50.png?v=20261207a\" /></td><td>< 5</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_4_5101.png?v=20261207a\" /></td><td>5 - 10</td></tr><tr><td style=\"text-align: center;\"><img src=\"legend/_4_102.png?v=20261207a\" /></td><td>10 ></td></tr></table>"}, N={"Дніпропетровська": 216, "Одеська": 133, "Харківська": 128, "Запорізька": 77, "Донецька": 50, "Херсонська": 54, "Миколаївська": 81, "Сумська": 56, "Чернігівська": 56}, IDS={"roads": "layer__40", "rail": "layer__41", "occ": "layer__45", "diia": "layer__13", "parks": "layer__44", "border": "layer__42", "hrom": "layer__2", "all": "layer__1", "stations": "layer__43", "centres": "layer___3"}, DIAG={"layer_2025_37": {"k": "bar", "f": "msme_prcos", "col": "#ebff41", "pen": "#5f5f5f", "lab": "Обсяг реалізованої продукції ММСП"}, "layer_2025_35": {"k": "bar", "f": "own_revpc", "col": "#ebff41", "pen": "#000000", "lab": "Власні доходи місцевих бюджетів, усього"}, "layer_12_27": {"k": "circle", "f": "alert_h", "col": "#ebff41", "pen": "#000000", "lab": "Години повітряної тривоги за останні 12 місяців"}}, EXTRA={"layer_12_27": {"name": "Кількість годин повітряної тривоги за останні 12 місяців"}}, NUMLAYER="layer_2025_39";
 var fmt=function(v,d){return Number(v).toLocaleString('uk-UA',{maximumFractionDigits:(d==null?1:d)});};
 var has=function(v){return v!==null&&v!==undefined&&v!==''&&!(typeof v==='number'&&isNaN(v));};
 var LAYERS={}; Object.keys(CFG).forEach(function(k){ if(window[k]) LAYERS[k]=window[k]; });
@@ -15932,7 +15917,15 @@ if(window.lay&&lay._container){ var C=lay._container;
   var col=lay.collapse; lay.collapse=function(){ if(isOpen()) pos=C.scrollTop; return col.apply(this,arguments); };
   if(lay._layersLink){ L.DomEvent.off(lay._layersLink,'focus',Object.getPrototypeOf(lay).expand,lay); L.DomEvent.on(lay._layersLink,'focus',lay.expand,lay); }
   var upd=lay._update;
-  lay._update=function(){ var a=isOpen()?C.scrollTop:pos, res=upd.apply(this,arguments); if(isOpen()) C.scrollTop=a; return res; };
+  /* the tree is rebuilt from scratch on every layer change and forgets which groups were open: remember them */
+  var txt=function(h){ var d=document.createElement('div'); d.innerHTML=h||''; return d.textContent.trim(); };
+  var keepFolds=function(){ var st={};
+    C.querySelectorAll('.leaflet-layerstree-header-name').forEach(function(nm){ var hd=nm.closest('.leaflet-layerstree-header'); if(!hd||!hd.parentNode) return;
+      var ch=hd.parentNode.querySelector(':scope > .leaflet-layerstree-children'); if(!ch||!ch.children.length) return;
+      st[nm.textContent.trim()]=!L.DomUtil.hasClass(ch,'leaflet-layerstree-hide'); });
+    (function walk(n){ if(!n) return; if(Array.isArray(n)){ n.forEach(walk); return; }
+      if(n.children){ var k=txt(n.label); if(k in st) n.collapsed=!st[k]; n.children.forEach(walk); } })(lay._overlaysTree); };
+  lay._update=function(){ var a=isOpen()?C.scrollTop:pos; if(this._overlaysTree) keepFolds(); var res=upd.apply(this,arguments); if(isOpen()) C.scrollTop=a; return res; };
   var head=L.DomUtil.create('div','lay-head'); head.innerHTML='<span>Шари карти</span><a href="#" role="button" title="Згорнути">✕</a>';
   lay._section.insertBefore(head,lay._section.firstChild);
   L.DomEvent.on(head.querySelector('a'),'click',function(e){L.DomEvent.preventDefault(e); L.DomEvent.stopPropagation(e); lay.collapse();});
