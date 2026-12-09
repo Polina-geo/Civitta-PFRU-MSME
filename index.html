@@ -15976,5 +15976,15 @@ pc.addTo(map);
   map.on('overlayadd overlayremove',function(){ setTimeout(apply,20); }); apply();
 })();
 </script>
+<script>
+/* кнопка переходу до карти з фільтрами (filters.html) */
+(function(){ if(!window.map) return;
+var fc=L.control({position:'topleft'});
+fc.onAdd=function(){ var d=L.DomUtil.create('div','leaflet-bar leaflet-control print-ctl');
+  d.innerHTML='<a href="filters.html" title="Карта з фільтрами" aria-label="Карта з фільтрами"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 3H2l8 9.46V19l4 2v-8.54L22 3z"/></svg></a>';
+  L.DomEvent.disableClickPropagation(d); return d; };
+fc.addTo(map);
+})();
+</script>
 </body>
 </html>
